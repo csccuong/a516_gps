@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLangChild"
+    android:layout_width="match_parent"
+    android:layout_height="46dp"
+    android:layout_marginVertical="2dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="10dp">
+
+    <TextView
+        android:id="@+id/tvChildRegionCode"
+        android:layout_width="wrap_content"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_lang_region_pill"
+        android:fontFamily="@font/lufga_semi_bold"
+        android:gravity="center"
+        android:minWidth="34dp"
+        android:paddingHorizontal="6dp"
+        android:textColor="@color/app_primary"
+        android:textSize="10.5sp" />
+
+    <TextView
+        android:id="@+id/tvChildLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:fontFamily="@font/inter_medium"
+        android:maxLines="1"
+        android:textColor="@color/app_text_primary"
+        android:textSize="14sp" />
+
+    <ImageView
+        android:id="@+id/ivChildRadio"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_radio_unchecked" />
+</LinearLayout>

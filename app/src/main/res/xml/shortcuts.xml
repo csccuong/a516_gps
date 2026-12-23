@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_setting_gps"
+        android:shortcutId="live_map"
+        android:shortcutLongLabel="@string/shortcut_live_map_long"
+        android:shortcutShortLabel="@string/shortcut_live_map_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.geotrack.phonelocation.gpstracker.ui.app.AppMainActivity"
+            android:targetPackage="com.geotrack.phonelocation.gpstracker">
+            <extra
+                android:name="extra_shortcut_action"
+                android:value="live_map" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_qr"
+        android:shortcutId="join_qr"
+        android:shortcutLongLabel="@string/shortcut_join_qr_long"
+        android:shortcutShortLabel="@string/shortcut_join_qr_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.geotrack.phonelocation.gpstracker.ui.app.AppMainActivity"
+            android:targetPackage="com.geotrack.phonelocation.gpstracker">
+            <extra
+                android:name="extra_shortcut_action"
+                android:value="join_qr" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tool_zone"
+        android:shortcutId="zone_alert"
+        android:shortcutLongLabel="@string/shortcut_zone_alert_long"
+        android:shortcutShortLabel="@string/shortcut_zone_alert_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.geotrack.phonelocation.gpstracker.ui.app.AppMainActivity"
+            android:targetPackage="com.geotrack.phonelocation.gpstracker">
+            <extra
+                android:name="extra_shortcut_action"
+                android:value="zone_alert" />
+        </intent>
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">เลือกภาษา</string>
+    <string name="please_select_language_to_continue">โปรดเลือกภาษาเพื่อดำเนินการต่อ</string>
+    <string name="save">บันทึก</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="next">ถัดไป</string>
+    <string name="onboarding_finish">เริ่มต้นใช้งาน</string>
+    <string name="loading_ads">กำลังโหลดโฆษณา...</string>
+    <string name="this_action_can_contain_ads">การดำเนินการนี้อาจมีโฆษณา...</string>
+    <string name="title_intro_1">แชร์ตำแหน่ง <font color="#5250D3">GPS</font> แบบเรียลไทม์</string>
+    <string name="title_intro_2">สร้างวงกลมตำแหน่งส่วนตัว</string>
+    <string name="title_intro_3">เข้าร่วมผ่านรหัสหรือ QR</string>
+    <string name="title_intro_4">การติดตามที่ปลอดภัย &amp; ยินยอมร่วมกัน</string>
+    <string name="title_intro1">ติดตามคนที่คุณรักแบบสดๆ บนแผนที่ด้วยมุมมองถนน ดาวเทียม และไฮบริด</string>
+    <string name="title_intro2">จัดกลุ่มแยกสำหรับครอบครัว เพื่อน โรงเรียน ที่ทำงาน หรือการเดินทางไว้ในที่เดียว</string>
+    <string name="title_intro3">เชิญสมาชิกหรือเข้าร่วมวงกลมใดก็ได้ในไม่กี่วินาทีด้วยรหัสเชิญหรือ QR</string>
+    <string name="title_intro4">การแชร์ตำแหน่งจะทำงานเฉพาะเมื่อมีความยินยอมร่วมกันเท่านั้น เพื่อปกป้องความเป็นส่วนตัวของคุณอย่างสมบูรณ์</string>
+</resources>

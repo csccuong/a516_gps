@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">Тілді таңдаңыз</string>
+    <string name="please_select_language_to_continue">Жалғастыру үшін тілді таңдаңыз</string>
+    <string name="save">Сақтау</string>
+    <string name="cancel">Болдырмау</string>
+    <string name="next">Келесі</string>
+    <string name="onboarding_finish">Бастау</string>
+    <string name="loading_ads">Жарнама жүктелуде...</string>
+    <string name="this_action_can_contain_ads">Бұл әрекетте жарнама болуы мүмкін...</string>
+
+    <string name="title_intro_1">Нақты уақыттағы <font color="#5250D3">GPS</font> орын бөлісу</string>
+    <string name="title_intro_2">Жеке геолокация шеңберлерін құрыңыз</string>
+    <string name="title_intro_3">Код немесе QR арқылы қосылу</string>
+    <string name="title_intro_4">Қауіпсіз және келісімге негізделген бақылау</string>
+
+    <string name="title_intro1">Көше, спутник және гибрид көріністері арқылы жақындарыңызды картадан тікелей бақылаңыз.</string>
+    <string name="title_intro2">Отбасы, достар, мектеп, кеңсе немесе саяхат үшін бөлек топтарды бір жерде реттеңіз.</string>
+    <string name="title_intro3">Шақыру коды немесе QR арқылы қатысушыларды шақырыңыз немесе кез келген шеңберге секунд ішінде қосылыңыз.</string>
+    <string name="title_intro4">Орналасқан жерді бөлісу тек өзара келісіммен жұмыс істейді, бұл сіздің құпиялылығыңызды толық қорғайды.</string>
+</resources>

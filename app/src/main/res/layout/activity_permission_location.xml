@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_card_soft">
+
+    <!-- Clean Top Bar: Brand Title (left) + Always-Clickable Skip Pill (right) -->
+    <LinearLayout
+        android:id="@+id/llToolbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="40dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/lufga_bold"
+            android:text="@string/perm_screen_title"
+            android:textColor="@color/app_text_primary"
+            android:textSize="19sp" />
+
+        <TextView
+            android:id="@+id/btnSkipTop"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_home_feature_card"
+            android:clickable="true"
+            android:elevation="1dp"
+            android:focusable="true"
+            android:fontFamily="@font/lufga_semi_bold"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:text="@string/perm_skip"
+            android:textColor="@color/app_text_primary"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Main Scrollable Content + Sticky Bottom CTA -->
+    <LinearLayout
+        android:id="@+id/body"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/llToolbar">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingTop="12dp"
+                android:paddingBottom="16dp">
+
+                <!-- Clean Animated Radar Hero Emblem (No cluttered cropped banner!) -->
+                <FrameLayout
+                    android:layout_width="132dp"
+                    android:layout_height="132dp">
+
+                    <com.geotrack.phonelocation.gpstracker.ui.common.RadarLoadingView
+                        android:id="@+id/radarPermHero"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <FrameLayout
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:layout_gravity="center"
+                        android:background="@drawable/bg_fab_circle"
+                        android:elevation="6dp">
+
+                        <ImageView
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_setting_gps"
+                            app:tint="@color/app_primary" />
+                    </FrameLayout>
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:fontFamily="@font/lufga_bold"
+                    android:gravity="center"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/perm_screen_headline"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/inter_regular"
+                    android:gravity="center"
+                    android:lineSpacingExtra="3dp"
+                    android:paddingHorizontal="8dp"
+                    android:text="@string/perm_screen_desc"
+                    android:textColor="@color/app_text_secondary"
+                    android:textSize="13.5sp" />
+
+                <!-- Permission Card 1: Location Access -->
+                <LinearLayout
+                    android:id="@+id/cardPermLocation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:background="@drawable/bg_home_feature_card"
+                    android:clickable="true"
+                    android:elevation="1dp"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="14dp">
+
+                    <FrameLayout
+                        android:id="@+id/flLocIconBg"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_soft_circle">
+
+                        <ImageView
+                            android:id="@+id/ivLocIcon"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_setting_gps"
+                            app:tint="@color/app_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lufga_semi_bold"
+                            android:text="@string/perm_card_location_title"
+                            android:textColor="@color/app_text_primary"
+                            android:textSize="15sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:fontFamily="@font/inter_regular"
+                            android:text="@string/perm_card_location_sub"
+                            android:textColor="@color/app_text_secondary"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btnPermLocationAction"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:background="@drawable/bg_pill_soft"
+                        android:fontFamily="@font/lufga_semi_bold"
+                        android:gravity="center"
+                        android:paddingHorizontal="14dp"
+                        android:text="@string/perm_allow_btn"
+                        android:textColor="@color/app_primary"
+                        android:textSize="12.5sp" />
+
+                    <FrameLayout
+                        android:id="@+id/ivPermLocationGranted"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:background="@drawable/bg_green_circle"
+                        android:visibility="gone">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@string/perm_badge_granted"
+                            android:src="@drawable/ic_check_white" />
+                    </FrameLayout>
+                </LinearLayout>
+
+                <!-- Permission Card 2: Notifications (Android 13+, hidden on API < 33) -->
+                <LinearLayout
+                    android:id="@+id/cardPermNotification"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_home_feature_card"
+                    android:clickable="true"
+                    android:elevation="1dp"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="14dp"
+                    android:visibility="gone">
+
+                    <FrameLayout
+                        android:id="@+id/flNotifIconBg"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_soft_circle">
+
+                        <ImageView
+                            android:id="@+id/ivNotifIcon"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_notification"
+                            app:tint="@color/app_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lufga_semi_bold"
+                                android:text="@string/perm_card_notif_title"
+                                android:textColor="@color/app_text_primary"
+                                android:textSize="15sp" />
+
+                            <TextView
+                                android:id="@+id/tvNotifBadge"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:background="@drawable/bg_soft_card"
+                                android:fontFamily="@font/inter_medium"
+                                android:paddingHorizontal="7dp"
+                                android:paddingVertical="2dp"
+                                android:text="@string/perm_badge_optional"
+                                android:textColor="@color/app_text_secondary"
+                                android:textSize="11sp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:fontFamily="@font/inter_regular"
+                            android:text="@string/perm_card_notif_sub"
+                            android:textColor="@color/app_text_secondary"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btnPermNotifAction"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:background="@drawable/bg_pill_soft"
+                        android:fontFamily="@font/lufga_semi_bold"
+                        android:gravity="center"
+                        android:paddingHorizontal="14dp"
+                        android:text="@string/perm_allow_btn"
+                        android:textColor="@color/app_primary"
+                        android:textSize="12.5sp" />
+
+                    <FrameLayout
+                        android:id="@+id/ivPermNotifGranted"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:background="@drawable/bg_green_circle"
+                        android:visibility="gone">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@string/perm_badge_granted"
+                            android:src="@drawable/ic_check_white" />
+                    </FrameLayout>
+                </LinearLayout>
+
+                <!-- Privacy Trust Note -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="6dp">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_setting_privacy"
+                        app:tint="@color/app_text_secondary" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/inter_regular"
+                        android:lineSpacingExtra="2dp"
+                        android:text="@string/perm_privacy_note"
+                        android:textColor="@color/app_text_secondary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Primary Bright CTA (Always Active: "Allow & Continue" -> "Continue") -->
+        <TextView
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_primary_button"
+            android:clickable="true"
+            android:elevation="4dp"
+            android:focusable="true"
+            android:fontFamily="@font/lufga_semi_bold"
+            android:gravity="center"
+            android:text="@string/perm_allow_continue_cta"
+            android:textColor="@color/white"
+            android:textSize="15.5sp" />
+
+        <!-- Calm Secondary Skip Link -->
+        <TextView
+            android:id="@+id/btnSkipBottom"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="6dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="@font/lufga_semi_bold"
+            android:gravity="center"
+            android:paddingHorizontal="20dp"
+            android:text="@string/perm_skip_for_now"
+            android:textColor="@color/app_primary"
+            android:textSize="13.5sp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

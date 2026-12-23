@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">言語を選択</string>
+    <string name="please_select_language_to_continue">続行するには言語を選択してください</string>
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="next">次へ</string>
+    <string name="onboarding_finish">はじめる</string>
+    <string name="loading_ads">広告を読み込み中...</string>
+    <string name="this_action_can_contain_ads">この操作には広告が含まれる場合があります...</string>
+    <string name="title_intro_1">リアルタイム <font color="#5250D3">GPS</font> 位置情報共有</string>
+    <string name="title_intro_2">プライベートな位置共有サークルを作成</string>
+    <string name="title_intro_3">コードまたは QR で参加</string>
+    <string name="title_intro_4">安全で相互同意に基づく共有</string>
+    <string name="title_intro1">標準・航空写真・ハイブリッド表示のマップで、大切な人の現在地をリアルタイムで確認できます。</string>
+    <string name="title_intro2">家族、友達、学校、職場、旅行などのグループを1か所で分けて管理できます。</string>
+    <string name="title_intro3">招待コードや QR を使って、数秒でメンバーを招待したりサークルに参加したりできます。</string>
+    <string name="title_intro4">位置情報の共有は双方の同意がある場合のみ機能し、プライバシーを完全に保護します。</string>
+</resources>

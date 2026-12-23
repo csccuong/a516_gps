@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+
+    <string name="resume_open_app" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+
+    <string name="banner_splash" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="inter_splash_high" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_splash" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+
+    <string name="native_language_high" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_language" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_language_high_click" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_language_click" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+
+    <string name="native_onboarding_1" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_onboarding_4" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_onboarding_full_1_2" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_onboarding_full_3_4" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+
+    <string name="inter_maps_high" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_maps" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_all" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_item" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+
+    <string name="native_all" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_home" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_banner" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="banner_all" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+
+    <string name="facebook_app_id" translatable="false">1234</string>
+    <string name="facebook_client_token" translatable="false">56789</string>
+    <string name="adjust_app_token" translatable="false"></string>
+    <string name="gsm_app_id" translatable="false"></string>
+
+
+
+<!--    <string name="app_id" translatable="false">ca-app-pub-9900730300733887~7817551199</string>-->
+
+<!--    <string name="resume_open_app" translatable="false">ca-app-pub-9900730300733887/7625979507</string>-->
+
+<!--    <string name="banner_splash" translatable="false">ca-app-pub-9900730300733887/3686734496</string>-->
+<!--    <string name="inter_splash_high" translatable="false">ca-app-pub-9900730300733887/2373652827</string>-->
+<!--    <string name="inter_splash" translatable="false">ca-app-pub-9900730300733887/4017906984</string>-->
+
+<!--    <string name="native_language_high" translatable="false">ca-app-pub-9900730300733887/4941619188</string>-->
+<!--    <string name="native_language" translatable="false">ca-app-pub-9900730300733887/6063129165</string>-->
+<!--    <string name="native_language_high_click" translatable="false">ca-app-pub-9900730300733887/1200171952</string>-->
+<!--    <string name="native_language_click" translatable="false">ca-app-pub-9900730300733887/7574008614</string>-->
+
+<!--    <string name="native_onboarding_1" translatable="false">ca-app-pub-9900730300733887/6578134488</string>-->
+<!--    <string name="native_onboarding_4" translatable="false">ca-app-pub-9900730300733887/1008600262</string>-->
+<!--    <string name="native_onboarding_full_1_2" translatable="false">ca-app-pub-9900730300733887/1327651118</string>-->
+<!--    <string name="native_onboarding_full_3_4" translatable="false">ca-app-pub-9900730300733887/3634763606</string>-->
+
+<!--    <string name="inter_maps_high" translatable="false">ca-app-pub-9900730300733887/6386562790</string>-->
+<!--    <string name="inter_maps" translatable="false">ca-app-pub-9900730300733887/9942664423</string>-->
+<!--    <string name="inter_all" translatable="false">ca-app-pub-9900730300733887/2016072941</string>-->
+<!--    <string name="inter_item" translatable="false"></string>-->
+
+<!--    <string name="native_all" translatable="false">ca-app-pub-9900730300733887/4690337747</string>-->
+<!--    <string name="native_home" translatable="false">ca-app-pub-9900730300733887/4690337747</string>-->
+<!--    <string name="native_banner" translatable="false">ca-app-pub-9900730300733887/2419397627</string>-->
+<!--    <string name="banner_all" translatable="false"></string>-->
+
+<!--    <string name="facebook_app_id" translatable="false">2033985011113839</string>-->
+<!--    <string name="facebook_client_token" translatable="false">0fae46d0aa2da07cfab63f385fba2c1f</string>-->
+<!--    <string name="adjust_app_token" translatable="false">q3msjyb3opvk</string>-->
+<!--    <string name="gsm_app_id" translatable="false">6b1fd15634582911a90fee86</string>-->
+</resources>

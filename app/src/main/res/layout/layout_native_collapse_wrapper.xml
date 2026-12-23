@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/app_surface">
+
+    <!-- Expanded Native Media Slot (native_collapse / native_all) -->
+    <FrameLayout
+        android:id="@+id/flCollapseExpanded"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Compact Collapse Button (shown once expanded native ad finishes loading) -->
+    <FrameLayout
+        android:id="@+id/btnCollapseNative"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="6dp"
+        android:background="@drawable/bg_fab_circle"
+        android:clickable="true"
+        android:contentDescription="@null"
+        android:elevation="6dp"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_chevron_down"
+            app:tint="@color/app_text_primary" />
+    </FrameLayout>
+
+    <!-- Collapsed Small Native Banner Slot (native_banner) -->
+    <FrameLayout
+        android:id="@+id/flCollapseBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+
+</FrameLayout>

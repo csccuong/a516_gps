@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">언어 선택</string>
+    <string name="please_select_language_to_continue">계속하려면 언어를 선택하세요</string>
+    <string name="save">저장</string>
+    <string name="cancel">취소</string>
+    <string name="next">다음</string>
+    <string name="onboarding_finish">시작하기</string>
+    <string name="loading_ads">광고 로드 중...</string>
+    <string name="this_action_can_contain_ads">이 작업에는 광고가 포함될 수 있습니다...</string>
+    <string name="title_intro_1">실시간 <font color="#5250D3">GPS</font> 위치 공유</string>
+    <string name="title_intro_2">프라이빗 위치 서클 만들기</string>
+    <string name="title_intro_3">코드 또는 QR로 참여</string>
+    <string name="title_intro_4">안전한 상호 동의 기반 추적</string>
+    <string name="title_intro1">일반, 위성, 하이브리드 지도로 소중한 사람들의 위치를 실시간으로 확인하세요.</string>
+    <string name="title_intro2">가족, 친구, 학교, 직장, 여행 그룹을 한곳에서 따로 관리하세요.</string>
+    <string name="title_intro3">초대 코드나 QR을 사용해 몇 초 만에 멤버를 초대하거나 서클에 참여하세요.</string>
+    <string name="title_intro4">위치 공유는 상호 동의가 있을 때만 작동하여 개인정보를 완벽하게 보호합니다.</string>
+</resources>

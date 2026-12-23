@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="44dp"
+    android:viewportWidth="44"
+    android:viewportHeight="44">
+    <!-- Satellite aerial terrain base -->
+    <path
+        android:fillColor="#27473B"
+        android:pathData="M10,0h24c5.52,0 10,4.48 10,10v24c0,5.52 -4.48,10 -10,10H10C4.48,44 0,39.52 0,34V10C0,4.48 4.48,0 10,0z" />
+    <path
+        android:fillColor="#3A6351"
+        android:pathData="M4,6c8,-2 16,6 24,2s12,4 12,12v14H4V6z" />
+    <path
+        android:fillColor="#1C3D52"
+        android:pathData="M0,28c9,-3 16,5 25,2s12,-5 19,-3v10c0,3.87 -3.13,7 -7,7H7c-3.87,0 -7,-3.13 -7,-7V28z" />
+    <!-- Subtle aerial contour highlight -->
+    <path
+        android:fillColor="#4E7E67"
+        android:pathData="M8,10h12v8H8z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,10c-3.31,0 -6,2.69 -6,6 0,4.5 6,11 6,11s6,-6.5 6,-11c0,-3.31 -2.69,-6 -6,-6zM22,18.2c-1.22,0 -2.2,-0.98 -2.2,-2.2s0.98,-2.2 2.2,-2.2 2.2,0.98 2.2,2.2 -0.98,2.2 -2.2,2.2z" />
+</vector>

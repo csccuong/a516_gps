@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootActionDialogCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_popup_card"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Top-right subtle dismiss button -->
+    <ImageView
+        android:id="@+id/btnDialogClose"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="12dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:contentDescription="@null"
+        android:focusable="true"
+        android:padding="7dp"
+        android:src="@drawable/ic_close_black"
+        app:tint="#9CA3B8" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="22dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="18dp">
+
+        <!-- Layered dual-ring tonal icon badge -->
+        <FrameLayout
+            android:id="@+id/flDialogIconBadge"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:background="@drawable/bg_dialog_badge_primary">
+
+            <ImageView
+                android:id="@+id/ivDialogIcon"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_setting_gps" />
+        </FrameLayout>
+
+        <!-- Optional PRO / Status pill tag -->
+        <TextView
+            android:id="@+id/tvDialogTag"
+            android:layout_width="wrap_content"
+            android:layout_height="22dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_pro_badge"
+            android:fontFamily="@font/lufga_bold"
+            android:gravity="center"
+            android:paddingHorizontal="10dp"
+            android:text="@string/pro_badge"
+            android:textColor="@color/pro_gold_text"
+            android:textSize="10.5sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvDialogTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="@font/lufga_bold"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp"
+            android:textColor="@color/app_text_primary"
+            android:textSize="19sp" />
+
+        <!-- Plain centered message -->
+        <ScrollView
+            android:id="@+id/svDialogMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fadingEdgeLength="16dp"
+            android:overScrollMode="ifContentScrolls"
+            android:requiresFadingEdge="vertical"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvDialogMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_regular"
+                    android:gravity="center"
+                    android:lineSpacingExtra="3dp"
+                    android:textColor="@color/app_text_secondary"
+                    android:textSize="13.5sp" />
+
+                <!-- Optional boxed highlight list (e.g. Active PRO benefits summary) -->
+                <TextView
+                    android:id="@+id/tvDialogBoxedMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_soft_card"
+                    android:fontFamily="@font/inter_regular"
+                    android:gravity="start"
+                    android:lineSpacingExtra="4dp"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="12dp"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Optional styled text input (used for Set Nickname) -->
+        <LinearLayout
+            android:id="@+id/llDialogInputContainer"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_type_default"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingEnd="8dp"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/edtDialogInput"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:fontFamily="@font/inter_medium"
+                android:imeOptions="actionDone"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLines="1"
+                android:textColor="@color/app_text_primary"
+                android:textColorHint="@color/app_text_secondary"
+                android:textSize="14.5sp" />
+
+            <ImageView
+                android:id="@+id/btnDialogInputClear"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:contentDescription="@null"
+                android:focusable="true"
+                android:padding="6dp"
+                android:src="@drawable/ic_close_black"
+                android:visibility="gone"
+                app:tint="@color/app_text_secondary" />
+        </LinearLayout>
+
+        <!-- Primary CTA -->
+        <LinearLayout
+            android:id="@+id/btnDialogPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_primary_button"
+            android:clickable="true"
+            android:elevation="3dp"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:id="@+id/ivDialogPrimaryIcon"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="7dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_crown"
+                android:visibility="gone"
+                app:tint="@color/white" />
+
+            <TextView
+                android:id="@+id/tvDialogPrimary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="@font/lufga_semi_bold"
+                android:maxLines="1"
+                android:textColor="@color/white"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <!-- Secondary CTA -->
+        <TextView
+            android:id="@+id/btnDialogSecondary"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_secondary_button"
+            android:clickable="true"
+            android:ellipsize="end"
+            android:focusable="true"
+            android:fontFamily="@font/lufga_semi_bold"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/app_primary"
+            android:textSize="14.5sp"
+            android:visibility="gone" />
+
+        <!-- Tertiary / Dismiss text CTA (for 3-button flows like Session Ended & Free Limit) -->
+        <TextView
+            android:id="@+id/tvDialogTertiary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="@font/inter_medium"
+            android:gravity="center"
+            android:minHeight="38dp"
+            android:paddingHorizontal="20dp"
+            android:textColor="@color/app_text_secondary"
+            android:textSize="13.5sp"
+            android:visibility="gone" />
+    </LinearLayout>
+</FrameLayout>

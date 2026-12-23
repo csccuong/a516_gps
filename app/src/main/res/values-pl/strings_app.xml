@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bottom Navigation -->
+    <string name="nav_people">Osoby</string>
+    <string name="nav_connection">Kręgi</string>
+    <string name="nav_setting">Ustawienia</string>
+    <string name="pro_badge">PRO</string>
+    <string name="pro_active_badge">PRO Aktywne</string>
+
+    <!-- Circle Types -->
+    <string name="circle_type_family">Rodzina</string>
+    <string name="circle_type_friend">Znajomi</string>
+    <string name="circle_type_school">Szkoła</string>
+    <string name="circle_type_office">Praca</string>
+    <string name="circle_type_travel">Podróż</string>
+    <string name="circle_type_custom">Własny</string>
+
+    <!-- People Tab -->
+    <string name="connections_title">Połączenia</string>
+    <string name="search_members_hint">Szukaj członków…</string>
+    <string name="search_pro_locked">Szukaj członków (PRO)</string>
+    <string name="add_member_btn">+ Dodaj członka</string>
+    <string name="empty_people_title">Brak kręgu</string>
+    <string name="empty_people_desc">Utwórz swój pierwszy Krąg Połączeń lub dołącz za pomocą kodu zaproszenia.</string>
+    <string name="you_suffix">%1$s (Ty)</string>
+    <string name="since_time">Od %1$s</string>
+    <string name="locating">Lokalizowanie…</string>
+    <string name="sharing_paused_label">Udostępnianie wstrzymane</string>
+    <string name="member_locked_label">Przejdź na PRO, aby zobaczyć tego członka</string>
+    <string name="distance_away">%1$s stąd</string>
+
+    <!-- Connection Tab & Circle Flows -->
+    <string name="connections_circle_title">Krąg Połączeń</string>
+    <string name="member_count_format">Członkowie: %1$d</string>
+    <string name="member_header_format">Członkowie (%1$d)</string>
+    <string name="member_header_free_format">Członkowie (%1$d/%2$d)</string>
+    <string name="circle_locked_status">Zablokowany · Przejdź na PRO, aby odblokować</string>
+    <string name="add_connections_circle">Dodaj Krąg Połączeń</string>
+    <string name="join_a_circle">Dołącz do kręgu</string>
+    <string name="join_a_circle_sub">Wpisz kod zaproszenia lub zeskanuj QR</string>
+    <string name="create_a_circle">Utwórz krąg</string>
+    <string name="create_a_circle_sub">Rozpocznij nową grupę</string>
+    <string name="choose_circle_type">Wybierz typ kręgu</string>
+    <string name="choose_circle_type_sub">Wybierz typ kręgu, aby pozostać w kontakcie z bliskimi.</string>
+    <string name="circle_name_hint">Nazwa kręgu (np. Moja Rodzina)</string>
+    <string name="create_circle_cta">Utwórz krąg</string>
+    <string name="enter_invite_code_title">Wpisz kod zaproszenia</string>
+    <string name="enter_invite_code_sub">Wpisz 6-znakowy kod lub zeskanuj kod QR kręgu.</string>
+    <string name="invite_code_hint">6-znakowy kod (np. 23A557)</string>
+    <string name="scan_qr_camera_btn">Zeskanuj QR aparatem</string>
+    <string name="join_now_cta">Dołącz do kręgu</string>
+    <string name="leave_circle">Opuść krąg</string>
+    <string name="delete_circle">Usuń krąg</string>
+    <string name="remove_member">Usuń członka</string>
+    <string name="leave_circle_confirm">Czy na pewno chcesz opuścić \"%1$s\"?</string>
+    <string name="delete_circle_confirm">Usunąć \"%1$s\" na stałe? Wszyscy członkowie zostaną rozłączeni.</string>
+    <string name="remove_member_confirm">Usunąć %1$s z tego kręgu?</string>
+
+    <!-- Add Member Sheet -->
+    <string name="add_member_title">Dodaj członka</string>
+    <string name="tab_invite_code">Zaproś kodem</string>
+    <string name="tab_scan_qr">Kod QR</string>
+    <string name="invite_loved_ones">Zaproś bliskich</string>
+    <string name="invite_loved_ones_sub">Udostępnij im ten kod lub QR, aby dodać ich do swojego kręgu połączeń.</string>
+    <string name="share_invite_link">Udostępnij link zaproszenia</string>
+    <string name="code_copied">Skopiowano kod zaproszenia!</string>
+
+    <!-- Free / PRO Limit Messages -->
+    <string name="err_invalid_code">Nieprawidłowy lub wygasły kod zaproszenia.</string>
+    <string name="err_already_member">Jesteś już członkiem tego kręgu.</string>
+    <string name="err_circle_full_free">Ten Krąg Połączeń osiągnął limit członków (%1$d/%1$d).</string>
+    <string name="free_circle_limit_title">Osiągnięto limit darmowych kręgów (%1$d/%1$d)</string>
+    <string name="free_circle_limit_msg">Darmowe konta mogą należeć maksymalnie do %1$d Kręgu Połączeń lub go posiadać. Przejdź na PRO, aby tworzyć nieograniczoną liczbę kręgów, lub opuść obecny krąg, aby dołączyć do \"%2$s\".</string>
+    <string name="action_upgrade_pro">Przejdź na PRO</string>
+    <string name="action_leave_and_join">Opuść stary i dołącz</string>
+    <string name="refresh_done">Zaktualizowano lokalizacje</string>
+    <string name="refresh_left_toast">Zaktualizowano (pozostało %1$d darmowych odświeżeń na dziś)</string>
+    <string name="last_sync_free">Auto-synchronizacja co %1$d min · Dotknij, aby odświeżyć</string>
+    <string name="live_tracking_active">GPS na żywo · PRO</string>
+
+    <!-- Map Layers -->
+    <string name="map_type_title">Typ mapy</string>
+    <string name="map_street">Ulice</string>
+    <string name="map_satellite">Satelita</string>
+    <string name="map_hybrid">Hybrydowa</string>
+
+    <!-- Sharing Status & Mutual Consent -->
+    <string name="status_sharing_24_7">Udostępnianie 24/7</string>
+    <string name="status_sharing_session">Udostępnianie · pozostało %1$d godz. %2$d min</string>
+    <string name="status_sharing_paused">Udostępnianie wstrzymane</string>
+    <string name="status_session_expired">Sesja wygasła</string>
+    <string name="share_location_toggle">Udostępniaj moją lokalizację</string>
+    <string name="share_location_sub_24_7">Ciągłe udostępnianie 24/7 jest aktywne</string>
+    <string name="share_location_sub_pro_sponsor">Odblokowane 24/7 przez właściciela kręgu PRO</string>
+    <string name="share_location_sub_session">Darmowa sesja: pozostało %1$d godz. %2$d min</string>
+    <string name="share_location_sub_expired">Sesja zakończona. Odnów lub przejdź na PRO, aby udostępniać 24/7.</string>
+    <string name="share_location_sub_paused">Wstrzymano — inni nie widzą Twojej lokalizacji na żywo</string>
+    <string name="renew_session_btn">Odnów sesję (%1$d godz.)</string>
+    <string name="session_expired_dialog_title">Sesja udostępniania zakończona</string>
+    <string name="session_expired_dialog_msg">Twoja darmowa sesja udostępniania w tle dobiegła końca. Odnów na kolejne %1$d godz. lub przejdź na PRO, aby udostępniać bez przerw 24/7.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_sharing">Udostępnianie lokalizacji na żywo</string>
+    <string name="notif_channel_alerts">Alerty sesji udostępniania</string>
+    <string name="notif_sharing_title">GPS Tracker udostępnia Twoją lokalizację</string>
+    <string name="notif_sharing_24_7_desc">Udostępnianie na żywo 24/7 w Twoim Kręgu Połączeń</string>
+    <string name="notif_sharing_session_desc">Darmowa sesja aktywna · pozostało %1$d min</string>
+    <string name="notif_action_pause_sharing">Wstrzymaj udostępnianie</string>
+    <string name="notif_session_expired_title">Sesja udostępniania lokalizacji zakończona</string>
+    <string name="notif_session_expired_desc">Otwórz GPS Tracker, aby odnowić udostępnianie lub przejść na PRO dla aktualizacji 24/7.</string>
+
+    <!-- Setting Tab & Edit Profile -->
+    <string name="setting_title">Ustawienia</string>
+    <string name="pro_banner_title">Odkryj GPS Tracker PRO</string>
+    <string name="pro_banner_sub">Nieograniczone kręgi, GPS na żywo i udostępnianie 24/7</string>
+    <string name="pro_banner_active_title">GPS Tracker PRO Aktywne</string>
+    <string name="edit_profile">Edytuj profil</string>
+    <string name="edit_profile_title">Edytuj profil</string>
+    <string name="display_name_hint">Wyświetlana nazwa</string>
+    <string name="choose_avatar">Wybierz awatar</string>
+    <string name="avatar_upload_photo">Prześlij zdjęcie</string>
+    <string name="avatar_change_photo">Zmień zdjęcie</string>
+    <string name="avatar_use_default">Użyj inicjałów</string>
+    <string name="avatar_default_hint">Domyślnie wyświetlane są Twoje inicjały</string>
+    <string name="avatar_upload_error">Nie udało się wczytać zdjęcia. Wybierz inny obraz.</string>
+    <string name="action_save">Zapisz</string>
+    <string name="location_permission">Uprawnienie do lokalizacji</string>
+    <string name="bg_location_permission">Dostęp do lokalizacji w tle</string>
+    <string name="perm_granted">Przyznano</string>
+    <string name="perm_not_granted">Dotknij, aby włączyć</string>
+    <string name="setting_language">Język</string>
+    <string name="setting_share_app">Udostępnij aplikację</string>
+    <string name="setting_rate_us">Oceń nas</string>
+    <string name="setting_privacy">Polityka prywatności</string>
+    <string name="setting_terms">Warunki korzystania</string>
+
+    <!-- Prominent Disclosure (Google Play Policy) -->
+    <string name="bg_disclosure_title">Dostęp do lokalizacji w tle</string>
+    <string name="bg_disclosure_msg">GPS Tracker: Phone Location zbiera dane o lokalizacji, aby umożliwić udostępnianie lokalizacji w czasie rzeczywistym członkom Twoich Kręgów Połączeń, nawet gdy aplikacja jest zamknięta lub nie jest używana.\n\nUdostępnianie lokalizacji działa wyłącznie za obopólną zgodą — możesz w każdej chwili wstrzymać udostępnianie lub opuścić dowolny krąg.</string>
+    <string name="bg_disclosure_allow">Kontynuuj</string>
+    <string name="bg_disclosure_not_now">Nie teraz</string>
+
+    <!-- Paywall (6-SKU Tier 1 / Global / 24h Sale — Direct Payment, No Trial) -->
+    <string name="paywall_title">Odblokuj GPS Tracker PRO</string>
+    <string name="paywall_sub">Pozostań w kontakcie dzięki śledzeniu GPS na żywo i nieograniczonym kręgom.</string>
+    <string name="paywall_sub_sale">24-godzinna oferta powitalna — 20% zniżki na miesięczny plan PRO!</string>
+    <string name="paywall_sale_timer">20%% ZNIŻKI · %1$s</string>
+    <string name="pro_badge_sale">PRO -20%</string>
+    <string name="pro_banner_sale_title">Oszczędź 20% · Oferta 24h PRO</string>
+    <string name="pro_banner_sale_sub">20%% zniżki na miesięczny plan PRO · Kończy się za %1$s</string>
+
+    <!-- 6 PRO Benefits (matching Figma Premium Paywall & 20% OFF Popup) -->
+    <string name="benefit_circles">Twórz nieograniczone grupy</string>
+    <string name="benefit_realtime">Śledzenie w czasie rzeczywistym</string>
+    <string name="benefit_members">Zapraszaj nielimitowanych członków</string>
+    <string name="benefit_lookup">Szybkie wyszukiwanie członków</string>
+    <string name="benefit_sharing">Udostępniaj lokalizację bez limitów</string>
+    <string name="benefit_no_ads">Korzystanie bez reklam</string>
+
+    <!-- 20% OFF Premium Popup -->
+    <string name="popup_title">GPS Tracker</string>
+    <string name="popup_subtitle">Phone Location</string>
+    <string name="popup_off_pct">20%</string>
+    <string name="popup_off_word">ZNIŻKI</string>
+    <string name="popup_price_month">%1$s / miesiąc</string>
+    <string name="popup_billed_caption">Rozliczane co miesiąc.\nZapłacisz łącznie %1$s.</string>
+    <string name="popup_cta">Kup Premium teraz</string>
+
+    <!-- Subscription Plans -->
+    <string name="plan_monthly_title">PRO Miesięczny</string>
+    <string name="plan_weekly_title">PRO Tygodniowy</string>
+    <string name="plan_per_month">/ miesiąc</string>
+    <string name="plan_per_week">/ tydzień</string>
+    <string name="badge_best_value">Najlepsza oferta</string>
+    <string name="badge_save_20">Oszczędź 20%</string>
+    <string name="billing_note_monthly">Rozliczane %1$s / miesiąc · Anuluj w dowolnym momencie</string>
+    <string name="billing_note_weekly">Rozliczane %1$s / tydzień · Anuluj w dowolnym momencie</string>
+    <string name="paywall_disclaimer">Płatność bezpośrednia przez Google Play Store. Brak darmowego okresu próbnego. Subskrypcja odnawia się automatycznie, chyba że zostanie anulowana co najmniej 24 godziny przed odnowieniem.</string>
+    <string name="paywall_cta_monthly">Kontynuuj · %1$s/mies.</string>
+    <string name="paywall_cta_sale">Odbierz 20%% zniżki · %1$s/mies.</string>
+    <string name="paywall_cta_weekly">Kontynuuj · %1$s/tydz.</string>
+    <string name="paywall_restore">Przywróć zakup</string>
+    <string name="paywall_billing_unavailable">Płatności w Sklepie Play są obecnie niedostępne. Spróbuj ponownie później.</string>
+    <string name="paywall_restored_pro">Przywrócono subskrypcję PRO!</string>
+    <string name="paywall_no_active_sub">Nie znaleziono aktywnej subskrypcji.</string>
+
+    <!-- Smart UX Enhancements (Edit Circle, Reset Code, Nickname, Directions, Battery, GPS Banner) -->
+    <string name="edit_circle">Edytuj krąg</string>
+    <string name="edit_circle_title">Edytuj krąg</string>
+    <string name="circle_updated">Zaktualizowano krąg</string>
+    <string name="reset_invite_code">Resetuj kod zaproszenia</string>
+    <string name="reset_invite_code_confirm">Wygenerować nowy kod zaproszenia? Poprzedni kod natychmiast przestanie działać.</string>
+    <string name="invite_code_reset_done">Wygenerowano nowy kod zaproszenia: %1$s</string>
+    <string name="set_nickname">Pseudonim</string>
+    <string name="set_nickname_title">Ustaw pseudonim</string>
+    <string name="set_nickname_hint">Własny pseudonim (np. Mama, Tata)</string>
+    <string name="set_nickname_sub">Widoczny tylko na Twoim urządzeniu. Pozostaw puste, aby użyć \"%1$s\".</string>
+    <string name="nickname_saved">Zaktualizowano pseudonim</string>
+    <string name="directions">Trasa</string>
+    <string name="copy_address">Kopiuj</string>
+    <string name="address_copied">Skopiowano lokalizację</string>
+    <string name="all_circles">Wszystkie kręgi</string>
+    <string name="fit_all_members">Pokaż wszystkich członków</string>
+    <string name="gps_off_warning">Lokalizacja (GPS) jest wyłączona</string>
+    <string name="offline_warning">Brak połączenia z internetem</string>
+    <string name="turn_on">Włącz</string>
+    <string name="just_now">Przed chwilą</string>
+    <string name="minutes_ago">%1$d min temu</string>
+    <string name="hours_ago">%1$d godz. temu</string>
+    <string name="deep_link_code_ready">Kod zaproszenia %1$s gotowy — dotknij Dołącz do kręgu</string>
+
+    <!-- No Internet Popup & Active PRO / Quota Alignment -->
+    <string name="no_internet_title">Brak połączenia z internetem</string>
+    <string name="no_internet_desc">Sprawdź połączenie Wi-Fi lub dane mobilne, aby śledzenie GPS na żywo i kręgi połączeń pozostały zsynchronizowane.</string>
+    <string name="no_internet_still_offline">Nadal offline — włącz Wi-Fi lub dane mobilne.</string>
+    <string name="no_internet_open_settings">Otwórz ustawienia</string>
+    <string name="no_internet_try_again">Spróbuj ponownie</string>
+    <string name="session_renewed_toast">Sesja udostępniania odnowiona na %1$d godz.</string>
+    <string name="circles_quota_pro">PRO · Nieograniczone kręgi (%1$d)</string>
+    <string name="circles_quota_free">Darmowy plan · %1$d/%2$d Krąg</string>
+    <string name="circles_quota_free_locked">Darmowy plan · %1$d aktywny, %2$d zablokowanych (PRO)</string>
+    <string name="plan_monthly_sale_title">PRO Miesięczny (20% zniżki)</string>
+    <string name="plan_pro_generic">GPS Tracker PRO</string>
+    <string name="pro_active_plan_sub">%1$s · Brak reklam i odblokowane wszystkie 6 korzyści PRO</string>
+    <string name="pro_summary_title">GPS Tracker PRO Aktywne</string>
+    <string name="pro_summary_body">Aktywny plan: %1$s\n\nOdblokowane korzyści:\n• Twórz nieograniczone grupy\n• Śledzenie w czasie rzeczywistym i 3 tryby mapy\n• Zapraszaj nielimitowanych członków\n• Szybkie wyszukiwanie członków\n• Udostępniaj lokalizację 24/7 bez limitów\n• Korzystanie bez reklam</string>
+    <string name="pro_manage_subscription">Zarządzaj subskrypcją</string>
+
+    <!-- Mandatory Pre-Home Permission Screen -->
+    <string name="perm_screen_title">Wymagane uprawnienie</string>
+    <string name="perm_screen_headline">Zezwól na lokalizację, aby pozostać\nw kontakcie bezpiecznie</string>
+    <string name="perm_screen_desc">GPS Tracker wymaga dostępu do lokalizacji, aby pokazywać pozycje na żywo na mapie i synchronizować Twoje Kręgi Połączeń.</string>
+    <string name="perm_card_location_title">Dostęp do lokalizacji</string>
+    <string name="perm_card_location_sub">Wymagany dla mapy GPS na żywo i udostępniania w kręgach</string>
+    <string name="perm_card_notif_title">Powiadomienia</string>
+    <string name="perm_card_notif_sub">Opcjonalnie · Alerty o statusie udostępniania i sesjach</string>
+    <string name="perm_badge_required">Wymagane</string>
+    <string name="perm_badge_optional">Opcjonalne</string>
+    <string name="perm_badge_granted">Przyznano</string>
+    <string name="perm_hint_grant_first">Włącz dostęp do lokalizacji powyżej, aby kontynuować</string>
+    <string name="perm_continue_cta">Kontynuuj</string>
+    <string name="perm_settings_dialog_title">Wymagane uprawnienie do lokalizacji</string>
+    <string name="perm_settings_dialog_msg">Odmówiono dostępu do lokalizacji. Włącz lokalizację w ustawieniach aplikacji, aby nadal korzystać z GPS Tracker.</string>
+    <string name="perm_open_settings">Otwórz ustawienia</string>
+
+    <!-- Smooth Loading States -->
+    <string name="loading_default">Ładowanie…</string>
+    <string name="loading_map_sync">Synchronizowanie mapy na żywo…</string>
+    <string name="loading_joining_circle">Dołączanie do kręgu…</string>
+    <string name="loading_restoring_purchase">Sprawdzanie subskrypcji…</string>
+    <string name="loading_opening_billing">Łączenie z Play Store…</string>
+    <string name="loading_timeout_retry">Trwa dłużej niż zwykle. Spróbuj ponownie.</string>
+
+    <!-- Join Circle OTP Sheet & Quick Invite -->
+    <string name="paste_code">Wklej</string>
+    <string name="paste_detected_code">Wklej kod: %1$s</string>
+    <string name="or_divider">LUB</string>
+    <string name="clear">Wyczyść</string>
+    <string name="invite_code_label">Kod zaproszenia</string>
+
+    <!-- Tools Tab & Restored Utility Suite -->
+    <string name="nav_tools">Narzędzia</string>
+    <string name="tools_title">Narzędzia GPS</string>
+    <string name="tools_subtitle">Strefy, pobliskie miejsca, ruch na żywo i narzędzia telefonu</string>
+    <string name="state_on">WŁ.</string>
+    <string name="state_off">WYŁ.</string>
+    <string name="tool_zone_alert">Alerty stref</string>
+    <string name="tool_zone_alert_sub">Strefy bezpieczne i niebezpieczne</string>
+    <string name="tool_alert_history">Historia alertów</string>
+    <string name="tool_alert_history_sub">Dziennik wejść i wyjść ze stref</string>
+    <string name="tool_nearby">Miejsca w pobliżu</string>
+    <string name="tool_nearby_sub">Znajdź miejsca wokół siebie</string>
+    <string name="tool_traffic">Monitor ruchu</string>
+    <string name="tool_traffic_sub">Warstwa ruchu na żywo na mapie</string>
+    <string name="tool_number_locator">Lokalizator numeru</string>
+    <string name="tool_number_locator_sub">Wyszukiwanie kraju i regionu</string>
+    <string name="tool_std_isd">Kody STD / ISD</string>
+    <string name="tool_std_isd_sub">Światowe numery kierunkowe</string>
+    <string name="tool_sim_info">Info o karcie SIM</string>
+    <string name="tool_sim_info_sub">Status operatora i sieci</string>
+    <string name="tool_guide">Jak używać</string>
+    <string name="tool_guide_sub">Szybka instrukcja konfiguracji</string>
+
+    <!-- Zone Alert & Alert History -->
+    <string name="zone_sheet_desc">Otrzymuj powiadomienia, gdy członkowie kręgu wchodzą lub opuszczają strefę.</string>
+    <string name="zone_empty_title">Nie utworzono jeszcze żadnych stref</string>
+    <string name="zone_empty_desc">Dodaj strefę bezpieczną lub niebezpieczną wokół domu, szkoły lub biura, aby monitorować wejścia i wyjścia.</string>
+    <string name="zone_create_cta">+ Utwórz strefę</string>
+    <string name="zone_name_hint">Nazwa strefy (np. Dom, Szkoła)</string>
+    <string name="zone_safe">Strefa bezpieczna</string>
+    <string name="zone_danger">Strefa niebezpieczna</string>
+    <string name="zone_radius_label">Promień alertu</string>
+    <string name="zone_notify_enter">Powiadamiaj przy wejściu do strefy</string>
+    <string name="zone_notify_exit">Powiadamiaj przy opuszczeniu strefy</string>
+    <string name="zone_delete_confirm">Usunąć strefę \"%1$s\"?</string>
+    <string name="zone_saved_toast">Strefa \"%1$s\" zapisana na mapie</string>
+    <string name="zone_event_entered">%1$s wszedł/weszła do %2$s</string>
+    <string name="zone_event_exited">%1$s opuścił(a) %2$s</string>
+    <string name="history_empty_title">Brak alertów</string>
+    <string name="history_empty_desc">Powiadomienia o wejściach i wyjściach z aktywnych stref pojawią się tutaj.</string>
+    <string name="history_clear_confirm">Wyczyścić całą historię alertów stref?</string>
+
+    <!-- Nearby Places -->
+    <string name="nearby_desc">Wybierz kategorię lub wyszukaj miejsca w pobliżu bieżącej lokalizacji GPS.</string>
+    <string name="nearby_search_hint">Szukaj dowolnego miejsca w pobliżu…</string>
+    <string name="search_cta">Szukaj</string>
+    <string name="nearby_hospital">Szpital</string>
+    <string name="nearby_pharmacy">Apteka</string>
+    <string name="nearby_police">Policja</string>
+    <string name="nearby_gas">Stacja paliw</string>
+    <string name="nearby_atm">Bankomat</string>
+    <string name="nearby_bank">Bank</string>
+    <string name="nearby_restaurant">Restauracja</string>
+    <string name="nearby_cafe">Kawiarnia</string>
+    <string name="nearby_hotel">Hotel</string>
+    <string name="nearby_supermarket">Sklep</string>
+    <string name="nearby_parking">Parking</string>
+    <string name="nearby_transit">Przystanek</string>
+
+    <!-- Traffic Finder -->
+    <string name="traffic_layer_title">Warstwa ruchu na żywo</string>
+    <string name="traffic_layer_desc">Pokaż kolory natężenia ruchu w czasie rzeczywistym bezpośrednio na mapie</string>
+    <string name="traffic_fast">Płynny</string>
+    <string name="traffic_moderate">Umiarkowany</string>
+    <string name="traffic_heavy">Duży</string>
+    <string name="traffic_dest_hint">Wpisz cel podróży, aby sprawdzić ruch na trasie…</string>
+    <string name="traffic_check_route">Sprawdź ruch na trasie</string>
+
+    <!-- Number Locator & STD/ISD -->
+    <string name="number_locator_desc">Rozpoznaj kraj, numer kierunkowy miasta lub prefiks operatora.</string>
+    <string name="number_input_hint">np. +1 212 555 0199 lub +84 912…</string>
+    <string name="number_invalid_err">Wpisz prawidłowy numer telefonu z kodem kraju (np. +1, +84, +44).</string>
+    <string name="view_on_map">Pokaż na mapie</string>
+    <string name="tab_isd_codes">Kody ISD</string>
+    <string name="tab_std_codes">Kody STD</string>
+    <string name="codes_search_hint">Szukaj kraju, miasta lub kodu…</string>
+    <string name="copied_value">Skopiowano: %1$s</string>
+
+    <!-- SIM Card Info -->
+    <string name="sim_carrier">Operator</string>
+    <string name="sim_country">Kod ISO kraju</string>
+    <string name="sim_operator_code">Kod operatora (MCC/MNC)</string>
+    <string name="sim_state">Status SIM</string>
+    <string name="sim_network">Typ sieci</string>
+
+    <!-- How to Use Guide -->
+    <string name="guide_step1_title">Utwórz krąg lub dołącz do niego</string>
+    <string name="guide_step1_desc">Załóż prywatny krąg Rodzina/Znajomi lub wpisz 6-znakowy kod, aby dołączyć do istniejącego.</string>
+    <string name="guide_step2_title">Zaproś kodem, linkiem lub QR</string>
+    <string name="guide_step2_desc">Udostępnij kod lub QR kręgu, aby bliscy mogli połączyć się w kilka sekund za obopólną zgodą.</string>
+    <string name="guide_step3_title">Skonfiguruj alerty stref</string>
+    <string name="guide_step3_desc">Twórz strefy bezpieczne lub niebezpieczne w karcie Narzędzia, aby otrzymywać alerty o przybyciu lub wyjściu członków.</string>
+    <string name="guide_step4_title">Pełna kontrola prywatności</string>
+    <string name="guide_step4_desc">Wstrzymaj udostępnianie lokalizacji lub opuść dowolny krąg w każdej chwili w karcie Ustawienia.</string>
+
+    <!-- Interactive On-Map Zone Picker -->
+    <string name="zone_search_address_hint">Szukaj adresu lub miejsca…</string>
+    <string name="zone_drag_map_hint">Przesuń mapę lub wyszukaj adres strefy</string>
+    <string name="zone_address_not_found">Nie znaleziono pasującego adresu.</string>
+    <string name="zone_enter_chip">Wejście</string>
+    <string name="zone_exit_chip">Wyjście</string>
+    <!-- Home Hub Dashboard -->
+    <string name="home_live_map_title">Mapa lokalizacji na żywo</string>
+    <string name="home_open_map_cta">Otwórz mapę na żywo</string>
+    <string name="home_section_tracking">Śledzenie i bezpieczeństwo</string>
+    <string name="home_people_sub">Śledź członków na żywo</string>
+    <string name="home_circles_sub">Zarządzaj swoimi kręgami</string>
+    <string name="home_invite_short">Zaproś</string>
+    <!-- Skippable Permission Screen -->
+    <string name="perm_skip">Pomiń</string>
+    <string name="perm_skip_for_now">Na razie pomiń</string>
+    <string name="perm_allow_btn">Zezwól</string>
+    <string name="perm_allow_continue_cta">Zezwól i kontynuuj</string>
+    <string name="perm_privacy_note">Masz pełną kontrolę — zmień uprawnienia lub wstrzymaj udostępnianie w dowolnym momencie w Ustawieniach.</string>
+    <string name="perm_banner_warning">Dostęp do lokalizacji jest wyłączony. Zezwól na GPS na żywo.</string>
+    <string name="action_see_all">Zobacz wszystko</string>
+    <!-- Per-Circle Location Sharing -->
+    <string name="join_share_location_title">Udostępnij lokalizację w tym kręgu</string>
+    <string name="join_share_location_on_sub">Członkowie zobaczą Twoją lokalizację na żywo</string>
+    <string name="join_share_location_off_sub">Dołączysz z ukrytą lokalizacją</string>
+    <string name="circle_share_location_title">Udostępnij tu moją lokalizację</string>
+    <string name="circle_share_on_sub">Widoczna dla członków tego kręgu</string>
+    <string name="circle_share_off_sub">Ukryta tylko w tym kręgu</string>
+    <string name="circle_share_global_off_sub">Globalne udostępnianie wstrzymane — włącz, aby wznowić</string>
+    <string name="circle_location_hidden_short">Ukryta</string>
+    <string name="circle_share_enabled_toast">Lokalizacja widoczna w %1$s</string>
+    <string name="circle_share_paused_toast">Lokalizacja ukryta w %1$s</string>
+    <string name="share_location_sub_all_circles_paused">Wstrzymano we wszystkich kręgach — włącz w dowolnym kręgu</string>
+    <!-- Countdown Timer & QR Confirmation Popup -->
+    <string name="popup_offer_ends_in">Oferta kończy się za · -20%</string>
+    <string name="popup_unit_hours">Godz</string>
+    <string name="popup_unit_minutes">Min</string>
+    <string name="popup_unit_seconds">Sek</string>
+    <string name="qr_confirm_title">Potwierdź zaproszenie</string>
+    <string name="qr_confirm_loading">Ładowanie zaproszenia…</string>
+    <string name="qr_confirm_location_label">Bieżąca lokalizacja</string>
+    <string name="qr_confirm_location_unavailable">Oczekiwanie na sygnał GPS…</string>
+    <string name="qr_confirm_hint">Dotknij Potwierdź, aby wyświetlić tego członka na mapie.</string>
+    <string name="action_confirm">Potwierdź</string>
+
+    <string name="qr_scanner_title">Skanuj kod QR</string>
+    <string name="qr_scanner_hint">Skieruj aparat na kod QR zaproszenia</string>
+    <string name="qr_scanner_gallery">Wybierz z galerii</string>
+    <string name="qr_no_code_in_image">Nie znaleziono kodu QR na tym obrazie</string>
+    <string name="qr_perm_denied_msg">Zezwól na dostęp do aparatu, aby skanować kody QR, lub wybierz obraz z galerii.</string>
+    <string name="qr_camera_unavailable">Aparat jest niedostępny. Możesz wybrać obraz QR z galerii.</string>
+
+    <string name="notif_channel_social">Circle &amp; Battery Alerts</string>
+    <string name="notif_low_battery_title">Low battery: %1$s</string>
+    <string name="notif_low_battery_desc">%1$s has %2$d%% battery left. Check their last location.</string>
+    <string name="notif_new_member_title">New member joined</string>
+    <string name="notif_new_member_desc">%1$s joined %2$s.</string>
+    <string name="notif_new_member_fallback">A new member</string>
+    <string name="shortcut_live_map_short">Live Map</string>
+    <string name="shortcut_live_map_long">Open Live Location Map</string>
+    <string name="shortcut_join_qr_short">Scan QR</string>
+    <string name="shortcut_join_qr_long">Join Circle via QR</string>
+    <string name="shortcut_zone_alert_short">Zone Alert</string>
+    <string name="shortcut_zone_alert_long">Open Safe &amp; Danger Zones</string>
+</resources>

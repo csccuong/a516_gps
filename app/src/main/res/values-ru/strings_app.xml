@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bottom Navigation -->
+    <string name="nav_people">Люди</string>
+    <string name="nav_connection">Круги</string>
+    <string name="nav_setting">Настройки</string>
+    <string name="pro_badge">PRO</string>
+    <string name="pro_active_badge">PRO активен</string>
+
+    <!-- Circle Types -->
+    <string name="circle_type_family">Семья</string>
+    <string name="circle_type_friend">Друзья</string>
+    <string name="circle_type_school">Школа</string>
+    <string name="circle_type_office">Офис</string>
+    <string name="circle_type_travel">Путешествия</string>
+    <string name="circle_type_custom">Свой</string>
+
+    <!-- People Tab -->
+    <string name="connections_title">Контакты</string>
+    <string name="search_members_hint">Поиск участников…</string>
+    <string name="search_pro_locked">Поиск участников (PRO)</string>
+    <string name="add_member_btn">+ Добавить участника</string>
+    <string name="empty_people_title">Пока нет кругов</string>
+    <string name="empty_people_desc">Создайте свой первый круг общения или присоединитесь по коду приглашения.</string>
+    <string name="you_suffix">%1$s (Вы)</string>
+    <string name="since_time">С %1$s</string>
+    <string name="locating">Определение…</string>
+    <string name="sharing_paused_label">Доступ приостановлен</string>
+    <string name="member_locked_label">Перейдите на PRO, чтобы видеть этого участника</string>
+    <string name="distance_away">%1$s от вас</string>
+
+    <!-- Connection Tab & Circle Flows -->
+    <string name="connections_circle_title">Круги общения</string>
+    <string name="member_count_format">Участников: %1$d</string>
+    <string name="member_header_format">Участники (%1$d)</string>
+    <string name="member_header_free_format">Участники (%1$d/%2$d)</string>
+    <string name="circle_locked_status">Закрыто · Перейдите на PRO для доступа</string>
+    <string name="add_connections_circle">Добавить круг</string>
+    <string name="join_a_circle">Присоединиться к кругу</string>
+    <string name="join_a_circle_sub">Введите код или отсканируйте QR</string>
+    <string name="create_a_circle">Создать круг</string>
+    <string name="create_a_circle_sub">Создать новую группу</string>
+    <string name="choose_circle_type">Выберите тип круга</string>
+    <string name="choose_circle_type_sub">Выберите тип круга, чтобы оставаться на связи с близкими.</string>
+    <string name="circle_name_hint">Название круга (напр., Моя семья)</string>
+    <string name="create_circle_cta">Создать круг</string>
+    <string name="enter_invite_code_title">Введите код приглашения</string>
+    <string name="enter_invite_code_sub">Введите 6-значный код или отсканируйте QR-код круга.</string>
+    <string name="invite_code_hint">6-значный код (напр., 23A557)</string>
+    <string name="scan_qr_camera_btn">Сканировать QR камерой</string>
+    <string name="join_now_cta">Присоединиться</string>
+    <string name="leave_circle">Покинуть круг</string>
+    <string name="delete_circle">Удалить круг</string>
+    <string name="remove_member">Удалить участника</string>
+    <string name="leave_circle_confirm">Вы уверены, что хотите покинуть \"%1$s\"?</string>
+    <string name="delete_circle_confirm">Удалить \"%1$s\" навсегда? Все участники будут отключены.</string>
+    <string name="remove_member_confirm">Удалить %1$s из этого круга?</string>
+
+    <!-- Add Member Sheet -->
+    <string name="add_member_title">Добавить участника</string>
+    <string name="tab_invite_code">По коду</string>
+    <string name="tab_scan_qr">QR-код</string>
+    <string name="invite_loved_ones">Пригласите близких</string>
+    <string name="invite_loved_ones_sub">Поделитесь этим кодом или QR-кодом, чтобы добавить их в свой круг.</string>
+    <string name="share_invite_link">Отправить ссылку-приглашение</string>
+    <string name="code_copied">Код приглашения скопирован!</string>
+
+    <!-- Free / PRO Limit Messages -->
+    <string name="err_invalid_code">Недействительный или истекший код приглашения.</string>
+    <string name="err_already_member">Вы уже являетесь участником этого круга.</string>
+    <string name="err_circle_full_free">В этом круге достигнут лимит участников (%1$d/%1$d).</string>
+    <string name="free_circle_limit_title">Достигнут лимит бесплатных кругов (%1$d/%1$d)</string>
+    <string name="free_circle_limit_msg">Бесплатный аккаунт может содержать не более %1$d круга. Перейдите на PRO для безлимитных кругов или покиньте текущий, чтобы вступить в \"%2$s\".</string>
+    <string name="action_upgrade_pro">Перейти на PRO</string>
+    <string name="action_leave_and_join">Выйти и вступить</string>
+    <string name="refresh_done">Геолокация обновлена</string>
+    <string name="refresh_left_toast">Обновлено (осталось %1$d бесплатных обновлений сегодня)</string>
+    <string name="last_sync_free">Автосинхр. каждые %1$d мин · Нажмите для обновления</string>
+    <string name="live_tracking_active">Живой GPS · PRO</string>
+
+    <!-- Map Layers -->
+    <string name="map_type_title">Тип карты</string>
+    <string name="map_street">Улица</string>
+    <string name="map_satellite">Спутник</string>
+    <string name="map_hybrid">Гибрид</string>
+
+    <!-- Sharing Status & Mutual Consent -->
+    <string name="status_sharing_24_7">Доступ 24/7</string>
+    <string name="status_sharing_session">Доступ · осталось %1$dч %2$dм</string>
+    <string name="status_sharing_paused">Доступ приостановлен</string>
+    <string name="status_session_expired">Сессия истекла</string>
+    <string name="share_location_toggle">Делиться геолокацией</string>
+    <string name="share_location_sub_24_7">Непрерывный доступ 24/7 активен</string>
+    <string name="share_location_sub_pro_sponsor">Открыто 24/7 владельцем PRO-круга</string>
+    <string name="share_location_sub_session">Бесплатная сессия: осталось %1$dч %2$dм</string>
+    <string name="share_location_sub_expired">Сессия завершена. Продлите или перейдите на PRO для 24/7.</string>
+    <string name="share_location_sub_paused">На паузе — другие не видят вашу геолокацию</string>
+    <string name="renew_session_btn">Продлить сессию (%1$dч)</string>
+    <string name="session_expired_dialog_title">Сессия доступа завершена</string>
+    <string name="session_expired_dialog_msg">Ваша бесплатная фоновая сессия завершилась. Продлите еще на %1$d ч. или перейдите на PRO для бесперебойной работы 24/7.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_sharing">Передача геолокации</string>
+    <string name="notif_channel_alerts">Уведомления о сессиях</string>
+    <string name="notif_sharing_title">GPS Tracker передает вашу геолокацию</string>
+    <string name="notif_sharing_24_7_desc">Живой обмен 24/7 с вашим кругом общения</string>
+    <string name="notif_sharing_session_desc">Бесплатная сессия активна · осталось %1$d мин</string>
+    <string name="notif_action_pause_sharing">Приостановить</string>
+    <string name="notif_session_expired_title">Сессия обмена геолокацией завершена</string>
+    <string name="notif_session_expired_desc">Откройте GPS Tracker для продления или перейдите на PRO для 24/7.</string>
+
+    <!-- Setting Tab & Edit Profile -->
+    <string name="setting_title">Настройки</string>
+    <string name="pro_banner_title">Откройте GPS Tracker PRO</string>
+    <string name="pro_banner_sub">Безлимитные круги, живой GPS &amp; доступ 24/7</string>
+    <string name="pro_banner_active_title">GPS Tracker PRO активен</string>
+    <string name="edit_profile">Редактировать профиль</string>
+    <string name="edit_profile_title">Редактировать профиль</string>
+    <string name="display_name_hint">Отображаемое имя</string>
+    <string name="choose_avatar">Выбрать аватар</string>
+    <string name="avatar_upload_photo">Загрузить фото</string>
+    <string name="avatar_change_photo">Изменить фото</string>
+    <string name="avatar_use_default">Использовать инициалы</string>
+    <string name="avatar_default_hint">По умолчанию отображаются инициалы имени</string>
+    <string name="avatar_upload_error">Не удалось загрузить фото. Попробуйте другое изображение.</string>
+    <string name="action_save">Сохранить</string>
+    <string name="location_permission">Доступ к геолокации</string>
+    <string name="bg_location_permission">Геолокация в фоне</string>
+    <string name="perm_granted">Разрешено</string>
+    <string name="perm_not_granted">Нажмите, чтобы включить</string>
+    <string name="setting_language">Язык</string>
+    <string name="setting_share_app">Поделиться приложением</string>
+    <string name="setting_rate_us">Оценить нас</string>
+    <string name="setting_privacy">Политика конфиденциальности</string>
+    <string name="setting_terms">Условия использования</string>
+
+    <!-- Prominent Disclosure (Google Play Policy) -->
+    <string name="bg_disclosure_title">Доступ к геолокации в фоне</string>
+    <string name="bg_disclosure_msg">GPS Tracker: Phone Location собирает данные о местоположении, чтобы обеспечивать передачу геолокации в реальном времени участникам ваших кругов, даже когда приложение закрыто или не используется.\n\nОбмен геолокацией работает только по взаимному согласию — вы можете в любой момент поставить его на паузу или покинуть любой круг.</string>
+    <string name="bg_disclosure_allow">Продолжить</string>
+    <string name="bg_disclosure_not_now">Не сейчас</string>
+
+    <!-- Paywall (6-SKU Tier 1 / Global / 24h Sale — Direct Payment, No Trial) -->
+    <string name="paywall_title">Откройте GPS Tracker PRO</string>
+    <string name="paywall_sub">Оставайтесь на связи с живым GPS-трекингом &amp; безлимитными кругами.</string>
+    <string name="paywall_sub_sale">Приветственное предложение 24ч — Скидка 20% на PRO на месяц!</string>
+    <string name="paywall_sale_timer">СКИДКА 20%% · %1$s</string>
+    <string name="pro_badge_sale">PRO -20%</string>
+    <string name="pro_banner_sale_title">Скидка 20% · Предложение PRO 24ч</string>
+    <string name="pro_banner_sale_sub">20%% скидка на PRO на месяц · Осталось %1$s</string>
+
+    <!-- 6 PRO Benefits (matching Figma Premium Paywall & 20% OFF Popup) -->
+    <string name="benefit_circles">Безлимитные группы</string>
+    <string name="benefit_realtime">Отслеживание в реальном времени</string>
+    <string name="benefit_members">Безлимитные участники</string>
+    <string name="benefit_lookup">Быстрый поиск участников</string>
+    <string name="benefit_sharing">Обмен геолокацией без ограничений</string>
+    <string name="benefit_no_ads">Без рекламы</string>
+
+    <!-- 20% OFF Premium Popup -->
+    <string name="popup_title">GPS Tracker</string>
+    <string name="popup_subtitle">Phone Location</string>
+    <string name="popup_off_pct">20%</string>
+    <string name="popup_off_word">СКИДКА</string>
+    <string name="popup_price_month">%1$s / мес</string>
+    <string name="popup_billed_caption">Ежемесячная оплата.\nИтого к оплате: %1$s.</string>
+    <string name="popup_cta">Получить Premium</string>
+
+    <!-- Subscription Plans -->
+    <string name="plan_monthly_title">PRO на месяц</string>
+    <string name="plan_weekly_title">PRO на неделю</string>
+    <string name="plan_per_month">/ мес</string>
+    <string name="plan_per_week">/ нед</string>
+    <string name="badge_best_value">Выгодно</string>
+    <string name="badge_save_20">Скидка 20%</string>
+    <string name="billing_note_monthly">Оплата %1$s / мес · Отмена в любой момент</string>
+    <string name="billing_note_weekly">Оплата %1$s / нед · Отмена в любой момент</string>
+    <string name="paywall_disclaimer">Прямая оплата через Google Play Store. Без бесплатного периода. Подписка продлевается автоматически, если не отменить ее минимум за 24 часа до продления.</string>
+    <string name="paywall_cta_monthly">Продолжить · %1$s/мес</string>
+    <string name="paywall_cta_sale">Забрать скидку 20%% · %1$s/мес</string>
+    <string name="paywall_cta_weekly">Продолжить · %1$s/нед</string>
+    <string name="paywall_restore">Восстановить покупку</string>
+    <string name="paywall_billing_unavailable">Оплата в Play Store сейчас недоступна. Повторите попытку позже.</string>
+    <string name="paywall_restored_pro">Подписка PRO восстановлена!</string>
+    <string name="paywall_no_active_sub">Активных подписок не найдено.</string>
+
+    <!-- Smart UX Enhancements (Edit Circle, Reset Code, Nickname, Directions, Battery, GPS Banner) -->
+    <string name="edit_circle">Изменить круг</string>
+    <string name="edit_circle_title">Изменить круг</string>
+    <string name="circle_updated">Круг обновлен</string>
+    <string name="reset_invite_code">Сбросить код приглашения</string>
+    <string name="reset_invite_code_confirm">Создать новый код приглашения? Предыдущий код сразу перестанет действовать.</string>
+    <string name="invite_code_reset_done">Новый код приглашения: %1$s</string>
+    <string name="set_nickname">Псевдоним</string>
+    <string name="set_nickname_title">Задать псевдоним</string>
+    <string name="set_nickname_hint">Свое имя (напр., Мама, Папа)</string>
+    <string name="set_nickname_sub">Видно только на вашем устройстве. Оставьте пустым, чтобы использовать \"%1$s\".</string>
+    <string name="nickname_saved">Псевдоним обновлен</string>
+    <string name="directions">Маршрут</string>
+    <string name="copy_address">Копировать</string>
+    <string name="address_copied">Адрес скопирован</string>
+    <string name="all_circles">Все круги</string>
+    <string name="fit_all_members">Показать всех</string>
+    <string name="gps_off_warning">Геолокация (GPS) выключена</string>
+    <string name="offline_warning">Нет подключения к интернету</string>
+    <string name="turn_on">Включить</string>
+    <string name="just_now">Только что</string>
+    <string name="minutes_ago">%1$dм назад</string>
+    <string name="hours_ago">%1$dч назад</string>
+    <string name="deep_link_code_ready">Код %1$s готов — нажмите «Присоединиться»</string>
+
+    <!-- No Internet Popup & Active PRO / Quota Alignment -->
+    <string name="no_internet_title">Нет подключения к интернету</string>
+    <string name="no_internet_desc">Проверьте Wi-Fi или мобильные данные для синхронизации живого GPS-трекинга и кругов общения.</string>
+    <string name="no_internet_still_offline">Все еще нет сети — включите Wi-Fi или мобильный интернет.</string>
+    <string name="no_internet_open_settings">Открыть настройки</string>
+    <string name="no_internet_try_again">Повторить</string>
+    <string name="session_renewed_toast">Сессия продлена на %1$d ч.</string>
+    <string name="circles_quota_pro">PRO · Безлимитные круги (%1$d)</string>
+    <string name="circles_quota_free">Бесплатно · %1$d/%2$d круг</string>
+    <string name="circles_quota_free_locked">Бесплатно · %1$d активен, %2$d закрыто (PRO)</string>
+    <string name="plan_monthly_sale_title">PRO на месяц (Скидка 20%)</string>
+    <string name="plan_pro_generic">GPS Tracker PRO</string>
+    <string name="pro_active_plan_sub">%1$s · Без рекламы &amp; все 6 функций PRO активны</string>
+    <string name="pro_summary_title">GPS Tracker PRO активен</string>
+    <string name="pro_summary_body">Активный план: %1$s\n\nДоступные преимущества:\n• Безлимитные группы\n• Живое отслеживание &amp; 3 режима карты\n• Безлимитные участники\n• Быстрый поиск участников\n• Обмен геолокацией 24/7 без ограничений\n• Без рекламы</string>
+    <string name="pro_manage_subscription">Управление подпиской</string>
+
+    <!-- Mandatory Pre-Home Permission Screen -->
+    <string name="perm_screen_title">Требуется разрешение</string>
+    <string name="perm_screen_headline">Разрешите геолокацию, чтобы\nоставаться на связи</string>
+    <string name="perm_screen_desc">GPS Tracker нужен доступ к геолокации для отображения позиций на карте и синхронизации ваших кругов.</string>
+    <string name="perm_card_location_title">Доступ к геолокации</string>
+    <string name="perm_card_location_sub">Необходимо для живой GPS-карты &amp; кругов</string>
+    <string name="perm_card_notif_title">Уведомления</string>
+    <string name="perm_card_notif_sub">Необязательно · Статус доступа &amp; сессии</string>
+    <string name="perm_badge_required">Обязательно</string>
+    <string name="perm_badge_optional">Необязательно</string>
+    <string name="perm_badge_granted">Разрешено</string>
+    <string name="perm_hint_grant_first">Включите доступ к геолокации выше для продолжения</string>
+    <string name="perm_continue_cta">Продолжить</string>
+    <string name="perm_settings_dialog_title">Нужен доступ к геолокации</string>
+    <string name="perm_settings_dialog_msg">Доступ к геолокации был отклонен. Разрешите его в настройках приложения, чтобы продолжить работу с GPS Tracker.</string>
+    <string name="perm_open_settings">Открыть настройки</string>
+
+    <!-- Smooth Loading States -->
+    <string name="loading_default">Загрузка…</string>
+    <string name="loading_map_sync">Синхронизация карты…</string>
+    <string name="loading_joining_circle">Вход в круг…</string>
+    <string name="loading_restoring_purchase">Проверка подписки…</string>
+    <string name="loading_opening_billing">Подключение к Play Store…</string>
+    <string name="loading_timeout_retry">Занимает больше времени, чем обычно. Попробуйте снова.</string>
+
+    <!-- Join Circle OTP Sheet & Quick Invite -->
+    <string name="paste_code">Вставить</string>
+    <string name="paste_detected_code">Вставить код: %1$s</string>
+    <string name="or_divider">ИЛИ</string>
+    <string name="clear">Очистить</string>
+    <string name="invite_code_label">Код приглашения</string>
+
+    <!-- Tools Tab & Restored Utility Suite -->
+    <string name="nav_tools">Инструменты</string>
+    <string name="tools_title">GPS-инструменты</string>
+    <string name="tools_subtitle">Зоны, места рядом, пробки онлайн и утилиты телефона</string>
+    <string name="state_on">ВКЛ</string>
+    <string name="state_off">ВЫКЛ</string>
+    <string name="tool_zone_alert">Оповещения о зонах</string>
+    <string name="tool_zone_alert_sub">Безопасные и опасные зоны</string>
+    <string name="tool_alert_history">История оповещений</string>
+    <string name="tool_alert_history_sub">Журнал входов и выходов из зон</string>
+    <string name="tool_nearby">Места рядом</string>
+    <string name="tool_nearby_sub">Найти места вокруг вас</string>
+    <string name="tool_traffic">Поиск пробок</string>
+    <string name="tool_traffic_sub">Слой пробок на карте в реальном времени</string>
+    <string name="tool_number_locator">Определитель номера</string>
+    <string name="tool_number_locator_sub">Поиск страны и региона</string>
+    <string name="tool_std_isd">Коды STD / ISD</string>
+    <string name="tool_std_isd_sub">Международные телефонные коды</string>
+    <string name="tool_sim_info">Данные SIM-карты</string>
+    <string name="tool_sim_info_sub">Оператор и состояние сети</string>
+    <string name="tool_guide">Как пользоваться</string>
+    <string name="tool_guide_sub">Краткое руководство</string>
+
+    <!-- Zone Alert & Alert History -->
+    <string name="zone_sheet_desc">Получайте уведомления, когда участники круга входят в зону или покидают её.</string>
+    <string name="zone_empty_title">Зоны ещё не созданы</string>
+    <string name="zone_empty_desc">Добавьте безопасную или опасную зону вокруг дома, школы или офиса, чтобы отслеживать входы и выходы.</string>
+    <string name="zone_create_cta">+ Создать зону</string>
+    <string name="zone_name_hint">Название зоны (напр., Дом, Школа)</string>
+    <string name="zone_safe">Безопасная зона</string>
+    <string name="zone_danger">Опасная зона</string>
+    <string name="zone_radius_label">Радиус оповещения</string>
+    <string name="zone_notify_enter">Уведомлять при входе в зону</string>
+    <string name="zone_notify_exit">Уведомлять при выходе из зоны</string>
+    <string name="zone_delete_confirm">Удалить зону \"%1$s\"?</string>
+    <string name="zone_saved_toast">Зона \"%1$s\" сохранена на карте</string>
+    <string name="zone_event_entered">%1$s вошёл(ла) в %2$s</string>
+    <string name="zone_event_exited">%1$s покинул(а) %2$s</string>
+    <string name="history_empty_title">Оповещений пока нет</string>
+    <string name="history_empty_desc">Здесь появятся уведомления о входах и выходах из ваших активных зон.</string>
+    <string name="history_clear_confirm">Очистить всю историю оповещений о зонах?</string>
+
+    <!-- Nearby Places -->
+    <string name="nearby_desc">Нажмите на категорию или найдите места рядом с вашим текущим GPS-положением.</string>
+    <string name="nearby_search_hint">Поиск любого места рядом…</string>
+    <string name="search_cta">Найти</string>
+    <string name="nearby_hospital">Больница</string>
+    <string name="nearby_pharmacy">Аптека</string>
+    <string name="nearby_police">Полиция</string>
+    <string name="nearby_gas">АЗС</string>
+    <string name="nearby_atm">Банкомат</string>
+    <string name="nearby_bank">Банк</string>
+    <string name="nearby_restaurant">Ресторан</string>
+    <string name="nearby_cafe">Кафе</string>
+    <string name="nearby_hotel">Отель</string>
+    <string name="nearby_supermarket">Магазин</string>
+    <string name="nearby_parking">Парковка</string>
+    <string name="nearby_transit">Остановка</string>
+
+    <!-- Traffic Finder -->
+    <string name="traffic_layer_title">Слой пробок онлайн</string>
+    <string name="traffic_layer_desc">Показывать загруженность дорог в реальном времени прямо на карте</string>
+    <string name="traffic_fast">Свободно</string>
+    <string name="traffic_moderate">Средне</string>
+    <string name="traffic_heavy">Плотно</string>
+    <string name="traffic_dest_hint">Введите пункт назначения для проверки пробок…</string>
+    <string name="traffic_check_route">Проверить пробки на маршруте</string>
+
+    <!-- Number Locator & STD/ISD -->
+    <string name="number_locator_desc">Определите страну, код города или префикс оператора.</string>
+    <string name="number_input_hint">напр., +1 212 555 0199 или +84 912…</string>
+    <string name="number_invalid_err">Введите корректный номер телефона с кодом страны (напр., +1, +84, +44).</string>
+    <string name="view_on_map">Показать на карте</string>
+    <string name="tab_isd_codes">Коды ISD</string>
+    <string name="tab_std_codes">Коды STD</string>
+    <string name="codes_search_hint">Поиск страны, города или кода…</string>
+    <string name="copied_value">Скопировано: %1$s</string>
+
+    <!-- SIM Card Info -->
+    <string name="sim_carrier">Оператор</string>
+    <string name="sim_country">ISO страны</string>
+    <string name="sim_operator_code">Код оператора (MCC/MNC)</string>
+    <string name="sim_state">Состояние SIM</string>
+    <string name="sim_network">Тип сети</string>
+
+    <!-- How to Use Guide -->
+    <string name="guide_step1_title">Создайте круг или присоединитесь</string>
+    <string name="guide_step1_desc">Создайте закрытый круг Семья/Друзья или введите 6-значный код для входа в существующий.</string>
+    <string name="guide_step2_title">Приглашайте по коду, ссылке или QR</string>
+    <string name="guide_step2_desc">Поделитесь кодом круга или QR-кодом, чтобы близкие подключились за секунды по взаимному согласию.</string>
+    <string name="guide_step3_title">Настройте оповещения о зонах</string>
+    <string name="guide_step3_desc">Создавайте безопасные или опасные зоны во вкладке Инструменты, чтобы получать уведомления о приходе и уходе участников.</string>
+    <string name="guide_step4_title">Полный контроль приватности</string>
+    <string name="guide_step4_desc">Приостановите передачу геолокации или покиньте любой круг в любое время во вкладке Настройки.</string>
+
+    <!-- Interactive On-Map Zone Picker -->
+    <string name="zone_search_address_hint">Поиск адреса или места…</string>
+    <string name="zone_drag_map_hint">Переместите карту или введите адрес зоны</string>
+    <string name="zone_address_not_found">Подходящий адрес не найден.</string>
+    <string name="zone_enter_chip">Вход</string>
+    <string name="zone_exit_chip">Выход</string>
+    <!-- Home Hub Dashboard -->
+    <string name="home_live_map_title">Карта в реальном времени</string>
+    <string name="home_open_map_cta">Открыть карту</string>
+    <string name="home_section_tracking">Отслеживание и защита</string>
+    <string name="home_people_sub">Участники на карте</string>
+    <string name="home_circles_sub">Управление кругами</string>
+    <string name="home_invite_short">Пригласить</string>
+    <!-- Skippable Permission Screen -->
+    <string name="perm_skip">Пропустить</string>
+    <string name="perm_skip_for_now">Позже</string>
+    <string name="perm_allow_btn">Разрешить</string>
+    <string name="perm_allow_continue_cta">Разрешить и продолжить</string>
+    <string name="perm_privacy_note">Полный контроль у вас — меняйте разрешения или ставьте передачу на паузу в любое время в Настройках.</string>
+    <string name="perm_banner_warning">Доступ к геолокации отключён. Разрешите для работы живого GPS.</string>
+    <string name="action_see_all">Смотреть все</string>
+    <!-- Per-Circle Location Sharing -->
+    <string name="join_share_location_title">Делиться геопозицией в этом круге</string>
+    <string name="join_share_location_on_sub">Участники будут видеть вашу геопозицию</string>
+    <string name="join_share_location_off_sub">Вы присоединитесь со скрытой геопозицией</string>
+    <string name="circle_share_location_title">Делиться геопозицией здесь</string>
+    <string name="circle_share_on_sub">Видно участникам этого круга</string>
+    <string name="circle_share_off_sub">Скрыто только в этом круге</string>
+    <string name="circle_share_global_off_sub">Общий доступ на паузе — включите для возобновления</string>
+    <string name="circle_location_hidden_short">Скрыто</string>
+    <string name="circle_share_enabled_toast">Геопозиция видна в %1$s</string>
+    <string name="circle_share_paused_toast">Геопозиция скрыта в %1$s</string>
+    <string name="share_location_sub_all_circles_paused">Приостановлено во всех кругах — включите в любом круге</string>
+    <!-- Countdown Timer & QR Confirmation Popup -->
+    <string name="popup_offer_ends_in">Акция закончится через · -20%</string>
+    <string name="popup_unit_hours">Час</string>
+    <string name="popup_unit_minutes">Мин</string>
+    <string name="popup_unit_seconds">Сек</string>
+    <string name="qr_confirm_title">Подтвердить приглашение</string>
+    <string name="qr_confirm_loading">Загрузка приглашения…</string>
+    <string name="qr_confirm_location_label">Текущая геопозиция</string>
+    <string name="qr_confirm_location_unavailable">Ожидание сигнала GPS…</string>
+    <string name="qr_confirm_hint">Нажмите Подтвердить, чтобы показать участника на карте.</string>
+    <string name="action_confirm">Подтвердить</string>
+
+    <string name="qr_scanner_title">Сканировать QR-код</string>
+    <string name="qr_scanner_hint">Наведите камеру на QR-код приглашения</string>
+    <string name="qr_scanner_gallery">Выбрать из галереи</string>
+    <string name="qr_no_code_in_image">QR-код на изображении не найден</string>
+    <string name="qr_perm_denied_msg">Разрешите доступ к камере для сканирования QR-кода или выберите фото из галереи.</string>
+    <string name="qr_camera_unavailable">Камера недоступна. Вы можете выбрать изображение с QR-кодом из галереи.</string>
+
+    <string name="notif_channel_social">Circle &amp; Battery Alerts</string>
+    <string name="notif_low_battery_title">Low battery: %1$s</string>
+    <string name="notif_low_battery_desc">%1$s has %2$d%% battery left. Check their last location.</string>
+    <string name="notif_new_member_title">New member joined</string>
+    <string name="notif_new_member_desc">%1$s joined %2$s.</string>
+    <string name="notif_new_member_fallback">A new member</string>
+    <string name="shortcut_live_map_short">Live Map</string>
+    <string name="shortcut_live_map_long">Open Live Location Map</string>
+    <string name="shortcut_join_qr_short">Scan QR</string>
+    <string name="shortcut_join_qr_long">Join Circle via QR</string>
+    <string name="shortcut_zone_alert_short">Zone Alert</string>
+    <string name="shortcut_zone_alert_long">Open Safe &amp; Danger Zones</string>
+</resources>

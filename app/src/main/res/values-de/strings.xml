@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">Sprache wählen</string>
+    <string name="please_select_language_to_continue">Bitte wähle eine Sprache aus, um fortzufahren</string>
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="next">Weiter</string>
+    <string name="onboarding_finish">Loslegen</string>
+    <string name="loading_ads">Anzeigen werden geladen...</string>
+    <string name="this_action_can_contain_ads">Diese Aktion kann Werbung enthalten...</string>
+    <string name="title_intro_1"><font color="#5250D3">GPS</font>-Standortfreigabe in Echtzeit</string>
+    <string name="title_intro_2">Private Standortkreise erstellen</string>
+    <string name="title_intro_3">Per Code oder QR beitreten</string>
+    <string name="title_intro_4">Sicheres Tracking mit Einverständnis</string>
+    <string name="title_intro1">Verfolge deine Liebsten live auf der Karte mit Straßen-, Satelliten- und Hybridansicht.</string>
+    <string name="title_intro2">Organisiere getrennte Gruppen für Familie, Freunde, Schule, Büro oder Reisen an einem Ort.</string>
+    <string name="title_intro3">Lade Mitglieder ein oder tritt jedem Kreis in Sekunden über einen Einladungscode oder QR bei.</string>
+    <string name="title_intro4">Die Standortfreigabe funktioniert nur mit gegenseitigem Einverständnis und schützt deine Privatsphäre vollständig.</string>
+</resources>

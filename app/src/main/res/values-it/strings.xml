@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">Seleziona lingua</string>
+    <string name="please_select_language_to_continue">Seleziona la lingua per continuare</string>
+    <string name="save">Salva</string>
+    <string name="cancel">Annulla</string>
+    <string name="next">Avanti</string>
+    <string name="onboarding_finish">Inizia</string>
+    <string name="loading_ads">Caricamento annunci...</string>
+    <string name="this_action_can_contain_ads">Questa azione può contenere annunci...</string>
+    <string name="title_intro_1">Condivisione posizione <font color="#5250D3">GPS</font> in tempo reale</string>
+    <string name="title_intro_2">Crea cerchie di posizione private</string>
+    <string name="title_intro_3">Unisciti tramite codice o QR</string>
+    <string name="title_intro_4">Tracciamento sicuro &amp; su consenso</string>
+    <string name="title_intro1">Segui i tuoi cari in tempo reale sulla mappa con vista stradale, satellitare e ibrida.</string>
+    <string name="title_intro2">Organizza gruppi separati per famiglia, amici, scuola, ufficio o viaggi in un unico posto.</string>
+    <string name="title_intro3">Invita membri o unisciti a qualsiasi cerchia in pochi secondi con un codice d\'invito o QR.</string>
+    <string name="title_intro4">La condivisione della posizione funziona solo con consenso reciproco, proteggendo completamente la tua privacy.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">Chọn ngôn ngữ</string>
+    <string name="please_select_language_to_continue">Vui lòng chọn ngôn ngữ để tiếp tục</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="next">Tiếp theo</string>
+    <string name="onboarding_finish">Bắt đầu</string>
+    <string name="loading_ads">Đang tải quảng cáo...</string>
+    <string name="this_action_can_contain_ads">Hành động này có thể chứa quảng cáo...</string>
+    <string name="title_intro_1">Chia sẻ vị trí <font color="#5250D3">GPS</font> theo thời gian thực</string>
+    <string name="title_intro_2">Tạo Vòng vị trí riêng tư</string>
+    <string name="title_intro_3">Tham gia qua Mã hoặc QR</string>
+    <string name="title_intro_4">Theo dõi an toàn &amp; đồng thuận</string>
+    <string name="title_intro1">Theo dõi người thân trực tiếp trên bản đồ với chế độ xem đường phố, vệ tinh và kết hợp.</string>
+    <string name="title_intro2">Sắp xếp các nhóm riêng cho gia đình, bạn bè, trường học, văn phòng hoặc du lịch tại một nơi.</string>
+    <string name="title_intro3">Mời thành viên hoặc tham gia bất kỳ vòng nào chỉ trong vài giây bằng mã mời hoặc mã QR.</string>
+    <string name="title_intro4">Chia sẻ vị trí chỉ hoạt động khi có sự đồng thuận từ hai phía, giúp quyền riêng tư của bạn luôn được bảo vệ.</string>
+</resources>

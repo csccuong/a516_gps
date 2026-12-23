@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bottom Navigation -->
+    <string name="nav_people">Люди</string>
+    <string name="nav_connection">Зв\'язки</string>
+    <string name="nav_setting">Налаштування</string>
+    <string name="pro_badge">PRO</string>
+    <string name="pro_active_badge">PRO активний</string>
+
+    <!-- Circle Types -->
+    <string name="circle_type_family">Сім\'я</string>
+    <string name="circle_type_friend">Друзі</string>
+    <string name="circle_type_school">Школа</string>
+    <string name="circle_type_office">Офіс</string>
+    <string name="circle_type_travel">Подорожі</string>
+    <string name="circle_type_custom">Власне</string>
+
+    <!-- People Tab -->
+    <string name="connections_title">Контакти</string>
+    <string name="search_members_hint">Пошук учасників…</string>
+    <string name="search_pro_locked">Пошук учасників (PRO)</string>
+    <string name="add_member_btn">+ Додати учасника</string>
+    <string name="empty_people_title">Ще немає жодного кола</string>
+    <string name="empty_people_desc">Створіть своє перше коло зв\'язків або приєднайтеся за кодом запрошення.</string>
+    <string name="you_suffix">%1$s (Ви)</string>
+    <string name="since_time">З %1$s</string>
+    <string name="locating">Визначення…</string>
+    <string name="sharing_paused_label">Доступ призупинено</string>
+    <string name="member_locked_label">Перейдіть на PRO, щоб бачити цього учасника</string>
+    <string name="distance_away">За %1$s</string>
+
+    <!-- Connection Tab & Circle Flows -->
+    <string name="connections_circle_title">Коло зв\'язків</string>
+    <string name="member_count_format">Учасників: %1$d</string>
+    <string name="member_header_format">Учасники (%1$d)</string>
+    <string name="member_header_free_format">Учасники (%1$d/%2$d)</string>
+    <string name="circle_locked_status">Заблоковано · Оновіть до PRO</string>
+    <string name="add_connections_circle">Додати коло зв\'язків</string>
+    <string name="join_a_circle">Приєднатися до кола</string>
+    <string name="join_a_circle_sub">Введіть код запрошення або скануйте QR</string>
+    <string name="create_a_circle">Створити коло</string>
+    <string name="create_a_circle_sub">Почати нову групу</string>
+    <string name="choose_circle_type">Оберіть тип кола</string>
+    <string name="choose_circle_type_sub">Виберіть тип кола, щоб залишатися на зв\'язку з близькими.</string>
+    <string name="circle_name_hint">Назва кола (напр., Моя сім\'я)</string>
+    <string name="create_circle_cta">Створити коло</string>
+    <string name="enter_invite_code_title">Введіть код запрошення</string>
+    <string name="enter_invite_code_sub">Введіть 6-значний код або відскануйте QR-код кола.</string>
+    <string name="invite_code_hint">6-значний код (напр., 23A557)</string>
+    <string name="scan_qr_camera_btn">Сканувати QR камерою</string>
+    <string name="join_now_cta">Приєднатися до кола</string>
+    <string name="leave_circle">Вийти з кола</string>
+    <string name="delete_circle">Видалити коло</string>
+    <string name="remove_member">Видалити учасника</string>
+    <string name="leave_circle_confirm">Ви впевнені, що хочете вийти з \"%1$s\"?</string>
+    <string name="delete_circle_confirm">Видалити \"%1$s\" назавжди? Усіх учасників буде від\'єднано.</string>
+    <string name="remove_member_confirm">Видалити %1$s із цього кола?</string>
+
+    <!-- Add Member Sheet -->
+    <string name="add_member_title">Додати учасника</string>
+    <string name="tab_invite_code">Запросити за кодом</string>
+    <string name="tab_scan_qr">QR-код</string>
+    <string name="invite_loved_ones">Запросіть близьких</string>
+    <string name="invite_loved_ones_sub">Поділіться цим кодом або QR, щоб додати їх до вашого кола зв\'язків.</string>
+    <string name="share_invite_link">Поділитися посиланням</string>
+    <string name="code_copied">Код запрошення скопійовано!</string>
+
+    <!-- Free / PRO Limit Messages -->
+    <string name="err_invalid_code">Недійсний або прострочений код запрошення.</string>
+    <string name="err_already_member">Ви вже є учасником цього кола.</string>
+    <string name="err_circle_full_free">У цьому колі зв\'язків досягнуто ліміт учасників (%1$d/%1$d).</string>
+    <string name="free_circle_limit_title">Досягнуто безкоштовний ліміт кіл (%1$d/%1$d)</string>
+    <string name="free_circle_limit_msg">Безкоштовні акаунти можуть створити або приєднатися до %1$d кола зв\'язків. Оновіться до PRO для необмежених кіл або вийдіть із поточного кола, щоб приєднатися до \"%2$s\".</string>
+    <string name="action_upgrade_pro">Оновити PRO</string>
+    <string name="action_leave_and_join">Вийти зі старого та приєднатися</string>
+    <string name="refresh_done">Геолокації оновлено</string>
+    <string name="refresh_left_toast">Оновлено (залишилося безкоштовних оновлень сьогодні: %1$d)</string>
+    <string name="last_sync_free">Автосинхронізація кожні %1$d хв · Натисніть для оновлення</string>
+    <string name="live_tracking_active">GPS у реальному часі · PRO</string>
+
+    <!-- Map Layers -->
+    <string name="map_type_title">Тип карти</string>
+    <string name="map_street">Вулиці</string>
+    <string name="map_satellite">Супутник</string>
+    <string name="map_hybrid">Гібрид</string>
+
+    <!-- Sharing Status & Mutual Consent -->
+    <string name="status_sharing_24_7">Поширення 24/7</string>
+    <string name="status_sharing_session">Поширення · залишилося %1$d год %2$d хв</string>
+    <string name="status_sharing_paused">Поширення призупинено</string>
+    <string name="status_session_expired">Сеанс завершено</string>
+    <string name="share_location_toggle">Ділитися моєю геолокацією</string>
+    <string name="share_location_sub_24_7">Безперервне поширення 24/7 увімкнено</string>
+    <string name="share_location_sub_pro_sponsor">Розблоковано 24/7 власником кола з PRO</string>
+    <string name="share_location_sub_session">Безкоштовний сеанс: залишилося %1$d год %2$d хв</string>
+    <string name="share_location_sub_expired">Сеанс завершено. Подовжіть або перейдіть на PRO для 24/7.</string>
+    <string name="share_location_sub_paused">Призупинено — інші не бачать вашу геолокацію</string>
+    <string name="renew_session_btn">Подовжити сеанс (%1$d год)</string>
+    <string name="session_expired_dialog_title">Сеанс поширення завершено</string>
+    <string name="session_expired_dialog_msg">Ваш безкоштовний фоновий сеанс поширення геолокації завершився. Подовжіть ще на %1$d год або перейдіть на PRO для безперервного доступу 24/7.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_sharing">Поширення геолокації наживо</string>
+    <string name="notif_channel_alerts">Сповіщення про сеанси</string>
+    <string name="notif_sharing_title">GPS Tracker ділиться вашою геолокацією</string>
+    <string name="notif_sharing_24_7_desc">Живий обмін 24/7 із вашим колом зв\'язків</string>
+    <string name="notif_sharing_session_desc">Безкоштовний сеанс активний · залишилося %1$d хв</string>
+    <string name="notif_action_pause_sharing">Призупинити</string>
+    <string name="notif_session_expired_title">Сеанс поширення геолокації завершився</string>
+    <string name="notif_session_expired_desc">Відкрийте GPS Tracker, щоб подовжити доступ або перейти на PRO для оновлень 24/7.</string>
+
+    <!-- Setting Tab & Edit Profile -->
+    <string name="setting_title">Налаштування</string>
+    <string name="pro_banner_title">Відкрийте GPS Tracker PRO</string>
+    <string name="pro_banner_sub">Безлімітні кола, живий GPS та обмін 24/7</string>
+    <string name="pro_banner_active_title">GPS Tracker PRO активний</string>
+    <string name="edit_profile">Редагувати профіль</string>
+    <string name="edit_profile_title">Редагування профілю</string>
+    <string name="display_name_hint">Відображуване ім\'я</string>
+    <string name="choose_avatar">Обрати аватар</string>
+    <string name="avatar_upload_photo">Завантажити фото</string>
+    <string name="avatar_change_photo">Змінити фото</string>
+    <string name="avatar_use_default">Використати ініціали</string>
+    <string name="avatar_default_hint">За замовчуванням показуються ініціали імені</string>
+    <string name="avatar_upload_error">Не вдалося завантажити фото. Спробуйте інше зображення.</string>
+    <string name="action_save">Зберегти</string>
+    <string name="location_permission">Доступ до геолокації</string>
+    <string name="bg_location_permission">Доступ до геолокації у фоні</string>
+    <string name="perm_granted">Надано</string>
+    <string name="perm_not_granted">Натисніть, щоб увімкнути</string>
+    <string name="setting_language">Мова</string>
+    <string name="setting_share_app">Поділитися додатком</string>
+    <string name="setting_rate_us">Оцінити нас</string>
+    <string name="setting_privacy">Політика конфіденційності</string>
+    <string name="setting_terms">Умови використання</string>
+
+    <!-- Prominent Disclosure (Google Play Policy) -->
+    <string name="bg_disclosure_title">Фоновий доступ до геолокації</string>
+    <string name="bg_disclosure_msg">GPS Tracker: Phone Location збирає дані про місцезнаходження, щоб забезпечувати обмін геолокацією в реальному часі з учасниками ваших кіл зв\'язків, навіть коли додаток закрито або не використовується.\n\nПоширення геолокації працює лише за взаємною згодою — ви можете будь-коли призупинити обмін або вийти з будь-якого кола.</string>
+    <string name="bg_disclosure_allow">Продовжити</string>
+    <string name="bg_disclosure_not_now">Не зараз</string>
+
+    <!-- Paywall (6-SKU Tier 1 / Global / 24h Sale — Direct Payment, No Trial) -->
+    <string name="paywall_title">Розблокуйте GPS Tracker PRO</string>
+    <string name="paywall_sub">Залишайтеся на зв\'язку з живим GPS та необмеженими колами.</string>
+    <string name="paywall_sub_sale">Вітальна пропозиція 24 год — знижка 20% на місячний PRO!</string>
+    <string name="paywall_sale_timer">ЗНИЖКА 20%% · %1$s</string>
+    <string name="pro_badge_sale">PRO -20%</string>
+    <string name="pro_banner_sale_title">Знижка 20% · Пропозиція PRO на 24 год</string>
+    <string name="pro_banner_sale_sub">Знижка 20%% на місячний PRO · Залишилося %1$s</string>
+
+    <!-- 6 PRO Benefits (matching Figma Premium Paywall & 20% OFF Popup) -->
+    <string name="benefit_circles">Створення безлімітних груп</string>
+    <string name="benefit_realtime">Відстеження в реальному часі</string>
+    <string name="benefit_members">Запрошення безлічі учасників</string>
+    <string name="benefit_lookup">Швидкий пошук учасників</string>
+    <string name="benefit_sharing">Обмін геолокацією без обмежень</string>
+    <string name="benefit_no_ads">Користування без реклами</string>
+
+    <!-- 20% OFF Premium Popup -->
+    <string name="popup_title">GPS Tracker</string>
+    <string name="popup_subtitle">Геолокація телефону</string>
+    <string name="popup_off_pct">20%</string>
+    <string name="popup_off_word">ЗНИЖКА</string>
+    <string name="popup_price_month">%1$s / місяць</string>
+    <string name="popup_billed_caption">Щомісячна оплата.\nЗагалом до сплати: %1$s.</string>
+    <string name="popup_cta">Отримати Преміум зараз</string>
+
+    <!-- Subscription Plans -->
+    <string name="plan_monthly_title">Місячний PRO</string>
+    <string name="plan_weekly_title">Тижневий PRO</string>
+    <string name="plan_per_month">/ місяць</string>
+    <string name="plan_per_week">/ тиждень</string>
+    <string name="badge_best_value">Найкраща ціна</string>
+    <string name="badge_save_20">Економія 20%</string>
+    <string name="billing_note_monthly">Оплата %1$s / міс · Скасування будь-коли</string>
+    <string name="billing_note_weekly">Оплата %1$s / тиж · Скасування будь-коли</string>
+    <string name="paywall_disclaimer">Пряма оплата через Google Play Store. Без безкоштовного пробного періоду. Підписка поновлюється автоматично, якщо не скасувати принаймні за 24 години до продовження.</string>
+    <string name="paywall_cta_monthly">Продовжити · %1$s/міс</string>
+    <string name="paywall_cta_sale">Отримати знижку 20%% · %1$s/міс</string>
+    <string name="paywall_cta_weekly">Продовжити · %1$s/тиж</string>
+    <string name="paywall_restore">Відновити покупку</string>
+    <string name="paywall_billing_unavailable">Оплата в Play Store зараз недоступна. Спробуйте пізніше.</string>
+    <string name="paywall_restored_pro">Підписку PRO відновлено!</string>
+    <string name="paywall_no_active_sub">Активної підписки не знайдено.</string>
+
+    <!-- Smart UX Enhancements (Edit Circle, Reset Code, Nickname, Directions, Battery, GPS Banner) -->
+    <string name="edit_circle">Редагувати коло</string>
+    <string name="edit_circle_title">Редагувати коло</string>
+    <string name="circle_updated">Коло оновлено</string>
+    <string name="reset_invite_code">Скинути код запрошення</string>
+    <string name="reset_invite_code_confirm">Створити новий код запрошення? Попередній код одразу перестане діяти.</string>
+    <string name="invite_code_reset_done">Створено новий код запрошення: %1$s</string>
+    <string name="set_nickname">Псевдонім</string>
+    <string name="set_nickname_title">Задати псевдонім</string>
+    <string name="set_nickname_hint">Власний псевдонім (напр., Мама, Тато)</string>
+    <string name="set_nickname_sub">Видно лише на вашому пристрої. Залиште порожнім, щоб використовувати \"%1$s\".</string>
+    <string name="nickname_saved">Псевдонім оновлено</string>
+    <string name="directions">Маршрут</string>
+    <string name="copy_address">Копіювати</string>
+    <string name="address_copied">Геолокацію скопійовано</string>
+    <string name="all_circles">Усі кола</string>
+    <string name="fit_all_members">Показати всіх учасників</string>
+    <string name="gps_off_warning">Геолокацію (GPS) вимкнено</string>
+    <string name="offline_warning">Немає підключення до інтернету</string>
+    <string name="turn_on">Увімкнути</string>
+    <string name="just_now">Щойно</string>
+    <string name="minutes_ago">%1$d хв тому</string>
+    <string name="hours_ago">%1$d год тому</string>
+    <string name="deep_link_code_ready">Код запрошення %1$s готовий — натисніть Приєднатися</string>
+
+    <!-- No Internet Popup & Active PRO / Quota Alignment -->
+    <string name="no_internet_title">Немає підключення до інтернету</string>
+    <string name="no_internet_desc">Перевірте Wi-Fi або мобільні дані, щоб синхронізувати живий GPS та ваші кола зв\'язків.</string>
+    <string name="no_internet_still_offline">Досі офлайн — увімкніть Wi-Fi або мобільний інтернет.</string>
+    <string name="no_internet_open_settings">Налаштування</string>
+    <string name="no_internet_try_again">Спробувати ще раз</string>
+    <string name="session_renewed_toast">Сеанс поширення подовжено на %1$d год</string>
+    <string name="circles_quota_pro">PRO · Безлімітні кола (%1$d)</string>
+    <string name="circles_quota_free">Безкоштовний план · %1$d/%2$d коло</string>
+    <string name="circles_quota_free_locked">Безкоштовний план · %1$d активне, %2$d заблоковано (PRO)</string>
+    <string name="plan_monthly_sale_title">Місячний PRO (Знижка 20%)</string>
+    <string name="plan_pro_generic">GPS Tracker PRO</string>
+    <string name="pro_active_plan_sub">%1$s · Без реклами та всі 6 переваг PRO відкрито</string>
+    <string name="pro_summary_title">GPS Tracker PRO активний</string>
+    <string name="pro_summary_body">Активний план: %1$s\n\nВідкриті переваги:\n• Створення безлімітних груп\n• Живе відстеження та 3 режими карти\n• Запрошення безлічі учасників\n• Швидкий пошук учасників\n• Безлімітний обмін геолокацією 24/7\n• Користування без реклами</string>
+    <string name="pro_manage_subscription">Керувати підпискою</string>
+
+    <!-- Mandatory Pre-Home Permission Screen -->
+    <string name="perm_screen_title">Потрібен дозвіл</string>
+    <string name="perm_screen_headline">Дозвольте геолокацію,\nщоб безпечно бути на зв\'язку</string>
+    <string name="perm_screen_desc">GPS Tracker потребує доступу до геолокації, щоб показувати позиції на карті в реальному часі та синхронізувати кола зв\'язків.</string>
+    <string name="perm_card_location_title">Доступ до геолокації</string>
+    <string name="perm_card_location_sub">Потрібен для живої GPS-карти та обміну в колах</string>
+    <string name="perm_card_notif_title">Сповіщення</string>
+    <string name="perm_card_notif_sub">Необов\'язково · Повідомлення про статус та сеанси</string>
+    <string name="perm_badge_required">Обов\'язково</string>
+    <string name="perm_badge_optional">Необов\'язково</string>
+    <string name="perm_badge_granted">Надано</string>
+    <string name="perm_hint_grant_first">Спочатку увімкніть доступ до геолокації вище</string>
+    <string name="perm_continue_cta">Продовжити</string>
+    <string name="perm_settings_dialog_title">Потрібен дозвіл на геолокацію</string>
+    <string name="perm_settings_dialog_msg">Дозвіл на геолокацію відхилено. Увімкніть геолокацію в налаштуваннях додатка, щоб продовжити користуватися GPS Tracker.</string>
+    <string name="perm_open_settings">Відкрити налаштування</string>
+
+    <!-- Smooth Loading States -->
+    <string name="loading_default">Завантаження…</string>
+    <string name="loading_map_sync">Синхронізація карти…</string>
+    <string name="loading_joining_circle">Приєднання до кола…</string>
+    <string name="loading_restoring_purchase">Перевірка підписки…</string>
+    <string name="loading_opening_billing">Підключення до Play Store…</string>
+    <string name="loading_timeout_retry">Займає більше часу, ніж зазвичай. Спробуйте ще раз.</string>
+
+    <!-- Join Circle OTP Sheet & Quick Invite -->
+    <string name="paste_code">Вставити</string>
+    <string name="paste_detected_code">Вставити код: %1$s</string>
+    <string name="or_divider">АБО</string>
+    <string name="clear">Очистити</string>
+    <string name="invite_code_label">Код запрошення</string>
+
+    <!-- Tools Tab & Restored Utility Suite -->
+    <string name="nav_tools">Інструменти</string>
+    <string name="tools_title">GPS-інструменти</string>
+    <string name="tools_subtitle">Зони, місця поруч, затори наживо та утиліти телефону</string>
+    <string name="state_on">УВІМК</string>
+    <string name="state_off">ВИМК</string>
+    <string name="tool_zone_alert">Сповіщення зон</string>
+    <string name="tool_zone_alert_sub">Безпечні та небезпечні зони</string>
+    <string name="tool_alert_history">Історія сповіщень</string>
+    <string name="tool_alert_history_sub">Журнал входів і виходів із зон</string>
+    <string name="tool_nearby">Місця поруч</string>
+    <string name="tool_nearby_sub">Знайти місця навколо вас</string>
+    <string name="tool_traffic">Монітор заторів</string>
+    <string name="tool_traffic_sub">Шар заторів наживо на карті</string>
+    <string name="tool_number_locator">Визначник номера</string>
+    <string name="tool_number_locator_sub">Пошук країни та регіону</string>
+    <string name="tool_std_isd">Коди STD / ISD</string>
+    <string name="tool_std_isd_sub">Міжнародні телефонні коди</string>
+    <string name="tool_sim_info">Інформація про SIM</string>
+    <string name="tool_sim_info_sub">Оператор і стан мережі</string>
+    <string name="tool_guide">Як користуватися</string>
+    <string name="tool_guide_sub">Швидкий посібник з налаштування</string>
+
+    <!-- Zone Alert & Alert History -->
+    <string name="zone_sheet_desc">Отримуйте сповіщення, коли учасники кола входять у зону або виходять із неї.</string>
+    <string name="zone_empty_title">Зони ще не створено</string>
+    <string name="zone_empty_desc">Додайте безпечну або небезпечну зону навколо дому, школи чи офісу, щоб відстежувати входи та виходи.</string>
+    <string name="zone_create_cta">+ Створити зону</string>
+    <string name="zone_name_hint">Назва зони (напр., Дім, Школа)</string>
+    <string name="zone_safe">Безпечна зона</string>
+    <string name="zone_danger">Небезпечна зона</string>
+    <string name="zone_radius_label">Радіус сповіщення</string>
+    <string name="zone_notify_enter">Сповіщати при вході в зону</string>
+    <string name="zone_notify_exit">Сповіщати при виході із зони</string>
+    <string name="zone_delete_confirm">Видалити зону \"%1$s\"?</string>
+    <string name="zone_saved_toast">Зону \"%1$s\" збережено на карті</string>
+    <string name="zone_event_entered">%1$s увійшов(ла) в %2$s</string>
+    <string name="zone_event_exited">%1$s вийшов(ла) з %2$s</string>
+    <string name="history_empty_title">Сповіщень ще немає</string>
+    <string name="history_empty_desc">Тут з\'являться сповіщення про входи та виходи з ваших активних зон.</string>
+    <string name="history_clear_confirm">Очистити всю історію сповіщень зон?</string>
+
+    <!-- Nearby Places -->
+    <string name="nearby_desc">Натисніть категорію або знайдіть місця поблизу вашого поточного GPS-розташування.</string>
+    <string name="nearby_search_hint">Пошук будь-якого місця поруч…</string>
+    <string name="search_cta">Пошук</string>
+    <string name="nearby_hospital">Лікарня</string>
+    <string name="nearby_pharmacy">Аптека</string>
+    <string name="nearby_police">Поліція</string>
+    <string name="nearby_gas">АЗС</string>
+    <string name="nearby_atm">Банкомат</string>
+    <string name="nearby_bank">Банк</string>
+    <string name="nearby_restaurant">Ресторан</string>
+    <string name="nearby_cafe">Кафе</string>
+    <string name="nearby_hotel">Готель</string>
+    <string name="nearby_supermarket">Магазин</string>
+    <string name="nearby_parking">Паркінг</string>
+    <string name="nearby_transit">Зупинка</string>
+
+    <!-- Traffic Finder -->
+    <string name="traffic_layer_title">Шар заторів наживо</string>
+    <string name="traffic_layer_desc">Показувати кольори завантаженості доріг у реальному часі просто на карті</string>
+    <string name="traffic_fast">Вільно</string>
+    <string name="traffic_moderate">Помірно</string>
+    <string name="traffic_heavy">Щільно</string>
+    <string name="traffic_dest_hint">Введіть пункт призначення, щоб перевірити затори…</string>
+    <string name="traffic_check_route">Перевірити затори на маршруті</string>
+
+    <!-- Number Locator & STD/ISD -->
+    <string name="number_locator_desc">Визначте країну, код міста або префікс оператора.</string>
+    <string name="number_input_hint">напр., +1 212 555 0199 або +84 912…</string>
+    <string name="number_invalid_err">Введіть дійсний номер телефону з кодом країни (напр., +1, +84, +44).</string>
+    <string name="view_on_map">Показати на карті</string>
+    <string name="tab_isd_codes">Коди ISD</string>
+    <string name="tab_std_codes">Коди STD</string>
+    <string name="codes_search_hint">Пошук країни, міста або коду…</string>
+    <string name="copied_value">Скопійовано: %1$s</string>
+
+    <!-- SIM Card Info -->
+    <string name="sim_carrier">Оператор</string>
+    <string name="sim_country">ISO країни</string>
+    <string name="sim_operator_code">Код оператора (MCC/MNC)</string>
+    <string name="sim_state">Стан SIM</string>
+    <string name="sim_network">Тип мережі</string>
+
+    <!-- How to Use Guide -->
+    <string name="guide_step1_title">Створіть коло або приєднайтеся</string>
+    <string name="guide_step1_desc">Створіть приватне коло Сім\'я/Друзі або введіть 6-символьний код, щоб приєднатися до наявного.</string>
+    <string name="guide_step2_title">Запрошуйте кодом, посиланням чи QR</string>
+    <string name="guide_step2_desc">Поділіться кодом кола або QR-кодом, щоб близькі підключилися за секунди за взаємною згодою.</string>
+    <string name="guide_step3_title">Налаштуйте сповіщення зон</string>
+    <string name="guide_step3_desc">Створюйте безпечні або небезпечні зони на вкладці Інструменти, щоб отримувати сповіщення про прибуття чи вихід учасників.</string>
+    <string name="guide_step4_title">Повний контроль приватності</string>
+    <string name="guide_step4_desc">Призупиняйте передачу геоданих або виходьте з будь-якого кола в будь-який час на вкладці Налаштування.</string>
+
+    <!-- Interactive On-Map Zone Picker -->
+    <string name="zone_search_address_hint">Пошук адреси або місця…</string>
+    <string name="zone_drag_map_hint">Перемістіть карту або знайдіть адресу зони</string>
+    <string name="zone_address_not_found">Відповідну адресу не знайдено.</string>
+    <string name="zone_enter_chip">Вхід</string>
+    <string name="zone_exit_chip">Вихід</string>
+    <!-- Home Hub Dashboard -->
+    <string name="home_live_map_title">Карта в реальному часі</string>
+    <string name="home_open_map_cta">Відкрити карту</string>
+    <string name="home_section_tracking">Відстеження та безпека</string>
+    <string name="home_people_sub">Учасники наживо</string>
+    <string name="home_circles_sub">Керуйте колами</string>
+    <string name="home_invite_short">Запросити</string>
+    <!-- Skippable Permission Screen -->
+    <string name="perm_skip">Пропустити</string>
+    <string name="perm_skip_for_now">Пізніше</string>
+    <string name="perm_allow_btn">Дозволити</string>
+    <string name="perm_allow_continue_cta">Дозволити та продовжити</string>
+    <string name="perm_privacy_note">Ви маєте повний контроль — змінюйте дозволи або призупиняйте передачу будь-коли в Налаштуваннях.</string>
+    <string name="perm_banner_warning">Доступ до геолокації вимкнено. Дозвольте для живого GPS.</string>
+    <string name="action_see_all">Дивитись усе</string>
+    <!-- Per-Circle Location Sharing -->
+    <string name="join_share_location_title">Ділитися локацією в цьому колі</string>
+    <string name="join_share_location_on_sub">Учасники бачитимуть вашу локацію наживо</string>
+    <string name="join_share_location_off_sub">Ви приєднаєтеся зі схованою локацією</string>
+    <string name="circle_share_location_title">Ділитися локацією тут</string>
+    <string name="circle_share_on_sub">Видно учасникам цього кола</string>
+    <string name="circle_share_off_sub">Сховано лише в цьому колі</string>
+    <string name="circle_share_global_off_sub">Загальний доступ на паузі — увімкніть для продовження</string>
+    <string name="circle_location_hidden_short">Сховано</string>
+    <string name="circle_share_enabled_toast">Локацію видно в %1$s</string>
+    <string name="circle_share_paused_toast">Локацію сховано в %1$s</string>
+    <string name="share_location_sub_all_circles_paused">Призупинено в усіх колах — увімкніть у будь-якому колі</string>
+    <!-- Countdown Timer & QR Confirmation Popup -->
+    <string name="popup_offer_ends_in">Акція завершиться через · -20%</string>
+    <string name="popup_unit_hours">Год</string>
+    <string name="popup_unit_minutes">Хв</string>
+    <string name="popup_unit_seconds">Сек</string>
+    <string name="qr_confirm_title">Підтвердити запрошення</string>
+    <string name="qr_confirm_loading">Завантаження запрошення…</string>
+    <string name="qr_confirm_location_label">Поточна локація</string>
+    <string name="qr_confirm_location_unavailable">Очікування сигналу GPS…</string>
+    <string name="qr_confirm_hint">Натисніть Підтвердити, щоб показати учасника на карті.</string>
+    <string name="action_confirm">Підтвердити</string>
+
+    <string name="qr_scanner_title">Сканувати QR-код</string>
+    <string name="qr_scanner_hint">Наведіть камеру на QR-код запрошення</string>
+    <string name="qr_scanner_gallery">Вибрати з галереї</string>
+    <string name="qr_no_code_in_image">QR-код на зображенні не знайдено</string>
+    <string name="qr_perm_denied_msg">Дозвольте доступ до камери для сканування QR-коду або виберіть фото з галереї.</string>
+    <string name="qr_camera_unavailable">Камера недоступна. Ви можете вибрати зображення з QR-кодом із галереї.</string>
+
+    <string name="notif_channel_social">Circle &amp; Battery Alerts</string>
+    <string name="notif_low_battery_title">Low battery: %1$s</string>
+    <string name="notif_low_battery_desc">%1$s has %2$d%% battery left. Check their last location.</string>
+    <string name="notif_new_member_title">New member joined</string>
+    <string name="notif_new_member_desc">%1$s joined %2$s.</string>
+    <string name="notif_new_member_fallback">A new member</string>
+    <string name="shortcut_live_map_short">Live Map</string>
+    <string name="shortcut_live_map_long">Open Live Location Map</string>
+    <string name="shortcut_join_qr_short">Scan QR</string>
+    <string name="shortcut_join_qr_long">Join Circle via QR</string>
+    <string name="shortcut_zone_alert_short">Zone Alert</string>
+    <string name="shortcut_zone_alert_long">Open Safe &amp; Danger Zones</string>
+</resources>

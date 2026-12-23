@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootZonePickerOverlay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="false"
+    android:focusable="false"
+    android:visibility="gone">
+
+    <!-- Top Floating Address Search Bar -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardZonePickerTopBar"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="14dp"
+        android:layout_marginTop="40dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="25dp"
+        app:cardElevation="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeColor="#14181D27"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <ImageView
+                android:id="@+id/btnZonePickerBack"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:contentDescription="@null"
+                android:focusable="true"
+                android:padding="7dp"
+                android:src="@drawable/ic_back" />
+
+            <EditText
+                android:id="@+id/edtZoneSearchAddress"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:fontFamily="@font/inter_medium"
+                android:hint="@string/zone_search_address_hint"
+                android:imeOptions="actionSearch"
+                android:inputType="textPostalAddress|textCapWords"
+                android:maxLines="1"
+                android:textColor="@color/app_text_primary"
+                android:textColorHint="@color/app_text_secondary"
+                android:textSize="13.5sp" />
+
+            <ImageView
+                android:id="@+id/btnZoneSearchClear"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:contentDescription="@null"
+                android:focusable="true"
+                android:padding="7dp"
+                android:src="@drawable/ic_close_black"
+                android:visibility="gone"
+                app:tint="@color/app_text_secondary" />
+
+            <FrameLayout
+                android:id="@+id/btnZoneSearchGo"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_marginStart="4dp"
+                android:background="@drawable/bg_purple_circle"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/ivZoneSearchIcon"
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/search_cta"
+                    android:src="@drawable/ic_search"
+                    app:tint="@color/white" />
+
+                <com.google.android.material.progressindicator.CircularProgressIndicator
+                    android:id="@+id/progressZoneSearch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:indeterminate="true"
+                    android:visibility="gone"
+                    app:indicatorColor="@color/white"
+                    app:indicatorSize="16dp"
+                    app:trackThickness="2dp" />
+            </FrameLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Floating Address Search Dropdown Results -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardZoneAddressSuggestions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="6dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_max="220dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cardZonePickerTopBar"
+        app:strokeColor="#14181D27"
+        app:strokeWidth="1dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvZoneAddressSuggestions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never"
+            android:paddingVertical="4dp" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Invisible Map Viewport Anchor (defines exact padded map center for the crosshair pin!) -->
+    <View
+        android:id="@+id/zonePickerMapViewport"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clickable="false"
+        android:focusable="false"
+        app:layout_constraintBottom_toTopOf="@id/cardZonePickerBottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cardZonePickerTopBar" />
+
+    <!-- Subtle Ground Anchor Dot at exact mathematical center of the GoogleMap circle -->
+    <View
+        android:id="@+id/vZoneCenterShadow"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:alpha="0.45"
+        android:background="@drawable/bg_dot_purple"
+        android:clickable="false"
+        android:focusable="false"
+        app:layout_constraintBottom_toBottomOf="@id/zonePickerMapViewport"
+        app:layout_constraintEnd_toEndOf="@id/zonePickerMapViewport"
+        app:layout_constraintStart_toStartOf="@id/zonePickerMapViewport"
+        app:layout_constraintTop_toTopOf="@id/zonePickerMapViewport" />
+
+    <!-- Center Zone Pin (tip sits right on vZoneCenterShadow; lifts smoothly while dragging map) -->
+    <ImageView
+        android:id="@+id/ivZonePickerCenterPin"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:clickable="false"
+        android:contentDescription="@null"
+        android:elevation="6dp"
+        android:focusable="false"
+        android:src="@drawable/ic_zone_center_pin"
+        android:translationY="-19dp"
+        app:layout_constraintBottom_toBottomOf="@id/zonePickerMapViewport"
+        app:layout_constraintEnd_toEndOf="@id/zonePickerMapViewport"
+        app:layout_constraintStart_toStartOf="@id/zonePickerMapViewport"
+        app:layout_constraintTop_toTopOf="@id/zonePickerMapViewport" />
+
+    <!-- Quick "My Location" FAB inside Zone Picker -->
+    <FrameLayout
+        android:id="@+id/btnZonePickerMyLoc"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_fab_circle"
+        android:clickable="true"
+        android:elevation="6dp"
+        android:focusable="true"
+        app:layout_constraintBottom_toTopOf="@id/cardZonePickerBottom"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_my_location" />
+    </FrameLayout>
+
+    <!-- Bottom Compact Floating Zone Configuration Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardZonePickerBottom"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="14dp"
+        android:layout_marginBottom="10dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="12dp"
+        app:layout_constraintBottom_toTopOf="@id/frZonePickerAds"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_goneMarginBottom="14dp"
+        app:strokeColor="#0D181D27"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp">
+
+            <!-- Live Center Address Preview -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_soft_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="8dp">
+
+                <ImageView
+                    android:id="@+id/ivPickerAddrIcon"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_setting_gps"
+                    app:tint="@color/status_green" />
+
+                <TextView
+                    android:id="@+id/tvZonePickerAddress"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/inter_medium"
+                    android:maxLines="2"
+                    android:text="@string/zone_drag_map_hint"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- Zone Name Input -->
+            <EditText
+                android:id="@+id/edtPickerZoneName"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_soft_card"
+                android:fontFamily="@font/inter_medium"
+                android:hint="@string/zone_name_hint"
+                android:imeOptions="actionDone"
+                android:inputType="textCapWords"
+                android:maxLength="32"
+                android:maxLines="1"
+                android:paddingHorizontal="12dp"
+                android:textColor="@color/app_text_primary"
+                android:textColorHint="@color/app_text_secondary"
+                android:textSize="13.5sp" />
+
+            <!-- Safe / Danger Toggle -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_segment_container"
+                android:orientation="horizontal"
+                android:padding="3dp">
+
+                <TextView
+                    android:id="@+id/btnPickerTypeSafe"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_segment_active"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/lufga_semi_bold"
+                    android:gravity="center"
+                    android:text="@string/zone_safe"
+                    android:textColor="@color/status_green"
+                    android:textSize="12.5sp" />
+
+                <TextView
+                    android:id="@+id/btnPickerTypeDanger"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/lufga_semi_bold"
+                    android:gravity="center"
+                    android:text="@string/zone_danger"
+                    android:textColor="@color/app_text_secondary"
+                    android:textSize="12.5sp" />
+            </LinearLayout>
+
+            <!-- Radius Slider + Live Readout -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lufga_semi_bold"
+                    android:text="@string/zone_radius_label"
+                    android:textColor="@color/app_text_secondary"
+                    android:textSize="12sp" />
+
+                <SeekBar
+                    android:id="@+id/seekPickerRadius"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="6dp"
+                    android:layout_weight="1"
+                    android:max="19"
+                    android:progress="2"
+                    android:progressTint="@color/app_primary"
+                    android:thumbTint="@color/app_primary" />
+
+                <TextView
+                    android:id="@+id/tvPickerRadiusValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lufga_bold"
+                    android:minWidth="46dp"
+                    android:gravity="end"
+                    android:text="300 m"
+                    android:textColor="@color/app_primary"
+                    android:textSize="12.5sp" />
+            </LinearLayout>
+
+            <!-- Bottom Action Bar: Enter/Exit chips + Save CTA -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chipPickerEnter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_type_selected"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/lufga_semi_bold"
+                    android:gravity="center"
+                    android:paddingHorizontal="12dp"
+                    android:text="@string/zone_enter_chip"
+                    android:textColor="@color/app_primary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/chipPickerExit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_type_selected"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/lufga_semi_bold"
+                    android:gravity="center"
+                    android:paddingHorizontal="12dp"
+                    android:text="@string/zone_exit_chip"
+                    android:textColor="@color/app_primary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/btnPickerSaveZone"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_primary_button"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/lufga_semi_bold"
+                    android:gravity="center"
+                    android:text="@string/action_save"
+                    android:textColor="@color/white"
+                    android:textSize="14.5sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Bottom Collapsible Native Ad Slot for Create Zone Alert -->
+    <FrameLayout
+        android:id="@+id/frZonePickerAds"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

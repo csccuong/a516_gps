@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="24dp">
+
+        <!-- Drag Handle -->
+        <View
+            android:layout_width="38dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_sheet_handle" />
+
+        <!-- Header Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_join_circle" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lufga_bold"
+                    android:text="@string/join_a_circle"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/inter_regular"
+                    android:text="@string/enter_invite_code_sub"
+                    android:textColor="@color/app_text_secondary"
+                    android:textSize="12.5sp" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/btnJoinSheetClose"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:contentDescription="@null"
+                android:focusable="true"
+                android:padding="7dp"
+                android:src="@drawable/ic_close_black"
+                app:tint="#9CA3B8" />
+        </LinearLayout>
+
+        <!-- Smart Clipboard Auto-Detected Invite Chip -->
+        <LinearLayout
+            android:id="@+id/llClipboardChip"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_type_selected"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_copy"
+                app:tint="@color/app_primary" />
+
+            <TextView
+                android:id="@+id/tvClipboardChip"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:fontFamily="@font/lufga_semi_bold"
+                android:maxLines="1"
+                android:textColor="@color/app_primary"
+                android:textSize="12.5sp" />
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_chevron_right"
+                app:tint="@color/app_primary" />
+        </LinearLayout>
+
+        <!-- 6 OTP-Style Character Slots with Overlaid Native EditText (No maxLength so full message paste works!) -->
+        <FrameLayout
+            android:id="@+id/flOtpInputBox"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:id="@+id/llOtpSlots"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvOtp0"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_otp_box_active"
+                    android:fontFamily="@font/lufga_bold"
+                    android:gravity="center"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:id="@+id/tvOtp1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_otp_box_empty"
+                    android:fontFamily="@font/lufga_bold"
+                    android:gravity="center"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:id="@+id/tvOtp2"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_otp_box_empty"
+                    android:fontFamily="@font/lufga_bold"
+                    android:gravity="center"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:id="@+id/tvOtp3"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_otp_box_empty"
+                    android:fontFamily="@font/lufga_bold"
+                    android:gravity="center"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:id="@+id/tvOtp4"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_otp_box_empty"
+                    android:fontFamily="@font/lufga_bold"
+                    android:gravity="center"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:id="@+id/tvOtp5"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_otp_box_empty"
+                    android:fontFamily="@font/lufga_bold"
+                    android:gravity="center"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="22sp" />
+            </LinearLayout>
+
+            <!-- Transparent full-width EditText handles tap, keyboard, backspace, and full-text Smart Paste natively -->
+            <EditText
+                android:id="@+id/edtJoinHiddenCode"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@null"
+                android:cursorVisible="false"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="textVisiblePassword|textCapCharacters|textNoSuggestions"
+                android:maxLines="1"
+                android:textColor="@android:color/transparent"
+                android:textColorHighlight="@android:color/transparent"
+                android:textColorHint="@android:color/transparent"
+                android:textCursorDrawable="@null"
+                android:textIsSelectable="false" />
+        </FrameLayout>
+
+        <!-- Inline Error + Quick Paste / Clear Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:minHeight="28dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvJoinInlineError"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter_medium"
+                android:textColor="@color/status_red"
+                android:textSize="12sp"
+                android:visibility="invisible" />
+
+            <TextView
+                android:id="@+id/btnJoinClearCode"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:layout_marginEnd="6dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="@font/inter_medium"
+                android:gravity="center"
+                android:paddingHorizontal="8dp"
+                android:text="@string/clear"
+                android:textColor="@color/app_text_secondary"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/btnJoinPasteCode"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:background="@drawable/bg_pill_soft"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingHorizontal="10dp">
+
+                <ImageView
+                    android:layout_width="13dp"
+                    android:layout_height="13dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_copy"
+                    app:tint="@color/app_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:fontFamily="@font/lufga_semi_bold"
+                    android:text="@string/paste_code"
+                    android:textColor="@color/app_primary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Per-Circle Location Visibility Preference before Joining -->
+        <LinearLayout
+            android:id="@+id/cardJoinShareLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_soft_card"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="10dp">
+
+            <FrameLayout
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:background="@drawable/bg_pill_soft">
+
+                <ImageView
+                    android:id="@+id/ivJoinShareIcon"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_my_location"
+                    app:tint="@color/app_primary" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/lufga_semi_bold"
+                    android:maxLines="1"
+                    android:text="@string/join_share_location_title"
+                    android:textColor="@color/app_text_primary"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvJoinShareSub"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/inter_regular"
+                    android:maxLines="2"
+                    android:text="@string/join_share_location_on_sub"
+                    android:textColor="@color/app_text_secondary"
+                    android:textSize="11.5sp" />
+            </LinearLayout>
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchJoinShareLocation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                app:thumbTint="@color/app_primary" />
+        </LinearLayout>
+
+        <!-- Primary Join Circle CTA with Inline Progress -->
+        <FrameLayout
+            android:id="@+id/btnJoinSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:alpha="0.45"
+            android:background="@drawable/bg_primary_button"
+            android:clickable="true"
+            android:elevation="3dp"
+            android:focusable="true">
+
+            <TextView
+                android:id="@+id/tvJoinSubmitText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/lufga_semi_bold"
+                android:text="@string/join_now_cta"
+                android:textColor="@color/white"
+                android:textSize="15sp" />
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/progressJoinSubmit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:indeterminate="true"
+                android:visibility="gone"
+                app:indicatorColor="@color/white"
+                app:indicatorSize="22dp"
+                app:trackColor="#40FFFFFF"
+                app:trackThickness="2.5dp" />
+        </FrameLayout>
+
+        <!-- Clean OR Divider -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="@color/app_divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="12dp"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/or_divider"
+                android:textColor="@color/app_text_secondary"
+                android:textSize="11.5sp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="@color/app_divider" />
+        </LinearLayout>
+
+        <!-- Secondary Scan QR CTA -->
+        <LinearLayout
+            android:id="@+id/btnJoinScanQr"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:background="@drawable/bg_secondary_button"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_qr"
+                app:tint="@color/app_primary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:fontFamily="@font/lufga_semi_bold"
+                android:text="@string/scan_qr_camera_btn"
+                android:textColor="@color/app_primary"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

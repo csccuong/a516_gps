@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="92dp"
+    android:height="92dp"
+    android:viewportWidth="92"
+    android:viewportHeight="92">
+    <!-- Outer soft translucent halo ring -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M46,46m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+    <!-- Crisp circular map canvas -->
+    <path
+        android:fillColor="#EEF2FF"
+        android:pathData="M46,46m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0" />
+    <!-- Subtle pastel park & city blocks inside circle -->
+    <path
+        android:fillColor="#D3F2E3"
+        android:pathData="M18,28 L34,22 L38,36 L22,42 Z" />
+    <path
+        android:fillColor="#D3F2E3"
+        android:pathData="M56,52 L74,46 L72,64 L54,68 Z" />
+    <path
+        android:fillColor="#DFE4FC"
+        android:pathData="M20,56 L42,50 L46,72 L26,74 Z" />
+    <path
+        android:fillColor="#DFE4FC"
+        android:pathData="M46,12 L68,16 L64,34 L44,30 Z" />
+    <!-- Clean white map road lines -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M10,44 L82,36 M16,66 L80,52 M36,10 L44,82 M60,12 L52,82"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2" />
+    <!-- Curved indigo tracking route between the two pins -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,52 C38,62 54,62 60,50 C64,42 62,36 62,34"
+        android:strokeColor="#5250D3"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+    <!-- Left Magenta-Pink Teardrop Pin -->
+    <path
+        android:fillColor="#30EC4899"
+        android:pathData="M30,54m-7,0a7,4 0,1 1,14 0a7,4 0,1 1,-14 0" />
+    <path
+        android:fillColor="#EC4899"
+        android:pathData="M30,30c-5.52,0 -10,4.48 -10,10c0,6.6 10,14 10,14s10,-7.4 10,-14C40,34.48 35.52,30 30,30z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,40m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <!-- Top-Right Indigo Teardrop Pin -->
+    <path
+        android:fillColor="#305250D3"
+        android:pathData="M62,40m-7,0a7,4 0,1 1,14 0a7,4 0,1 1,-14 0" />
+    <path
+        android:fillColor="#5250D3"
+        android:pathData="M62,16c-5.52,0 -10,4.48 -10,10c0,6.6 10,14 10,14s10,-7.4 10,-14C72,20.48 67.52,16 62,16z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,26m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <!-- Clean crisp outer circle rim -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46,46m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="2" />
+</vector>

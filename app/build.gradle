@@ -1,0 +1,169 @@
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
+plugins {
+    alias(libs.plugins.androidApplication)
+    alias(libs.plugins.googleServices)
+    alias(libs.plugins.firebaseCrashlytics)
+    alias(libs.plugins.firebaseAppDistribution)
+}
+
+android {
+    namespace = "com.geotrack.phonelocation.gpstracker"
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = "com.geotrack.phonelocation.gpstracker"
+        minSdk = 24
+        targetSdk = 37
+        versionCode 2
+        versionName "0.0.2"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        resourceConfigurations += [
+            "en", "es", "pt", "hi", "fr", "ru", "de", "in", "id",
+            "vi", "ar", "ja", "ko", "th", "tr", "pl", "uk", "kk", "it", "zh", "zh-rTW"
+        ]
+    }
+
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
+
+    signingConfigs {
+        create("release") {
+            // Signing configuration goes here
+        }
+    }
+
+    buildTypes {
+        getByName("release") {
+            minifyEnabled = true
+            shrinkResources = true
+            proguardFiles(
+                    getDefaultProguardFile("proguard-android-optimize.txt"),
+                    "proguard-rules.pro"
+            )
+            signingConfig = signingConfigs.getByName("release")
+        }
+        getByName("debug") {
+            minifyEnabled = false
+        }
+    }
+
+    flavorDimensions.add("default")
+    productFlavors {
+        create("develop") {
+            // applicationIdSuffix = ".dev"
+        }
+        create("production") {
+            // Production-specific configurations
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+
+    buildFeatures {
+        dataBinding = false
+        viewBinding = true
+        buildConfig = true
+    }
+
+    packaging {
+        resources {
+            excludes += [
+                "META-INF/DEPENDENCIES",
+                "META-INF/LICENSE",
+                "META-INF/LICENSE.txt",
+                "META-INF/LICENSE.md",
+                "META-INF/NOTICE",
+                "META-INF/NOTICE.txt",
+                "META-INF/NOTICE.md",
+                "META-INF/*.version",
+                "DebugProbesKt.bin",
+                "kotlin-tooling-metadata.json",
+                "**/*.proto"
+            ]
+        }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(JvmTarget.JVM_17)
+        freeCompilerArgs.add("-Xskip-metadata-version-check")
+    }
+}
+
+base {
+    def formattedDate = new Date().format('MM.dd.yyyy')
+    archivesName = "A516_GPSTracker_v${android.defaultConfig.versionName}_${formattedDate}"
+}
+
+dependencies {
+    // AndroidX & Coroutines
+    implementation(libs.coreKtx)
+    implementation(libs.activityKtx)
+    implementation(libs.lifecycleViewModelKtx)
+    implementation(libs.lifecycleRuntimeKtx)
+    implementation(libs.coroutinesAndroid)
+    implementation(libs.appcompat)
+    implementation(libs.material)
+    implementation(libs.constraintlayout)
+
+    // Maps, Location, QR Scanner & Billing
+    implementation(libs.playServicesMaps)
+    implementation(libs.playServicesLocation)
+    implementation(libs.cameraCore)
+    implementation(libs.cameraCamera2)
+    implementation(libs.cameraLifecycle)
+    implementation(libs.cameraView)
+    implementation(libs.zxingCore)
+    implementation(libs.billing)
+
+    // Firebase (only active products)
+    implementation(platform(libs.firebaseBom))
+    implementation(libs.firebaseAnalytics)
+    implementation(libs.firebaseConfig)
+    implementation(libs.firebaseDatabase)
+    implementation(libs.firebaseAuth)
+    implementation(libs.firebaseCrashlytics)
+
+    // Ads SDK (GMA Next-Gen) + Mediation
+    implementation(libs.libraryGma)
+    implementation(libs.facebookCore)
+    implementation(libs.facebookMediation)
+    implementation(libs.applovinMediation)
+    implementation(libs.inmobiMediation)
+    implementation(libs.pangleMediation)
+    implementation(libs.mintegralMediation)
+    implementation(libs.unityAds) {
+        // Optional Unity multiplayer coherence library (unused in non-game apps; ~2.5 MB native + DEX)
+        exclude(group: "com.unity3d.coherence", module: "coherencelib")
+    }
+    implementation(libs.unityMediation)
+    implementation(libs.pubscaleAdapter)
+
+    // UI & Utility (required by library-gma FO & native ad layouts)
+    implementation(libs.shimmer)
+    implementation(libs.installReferrer)
+    implementation(libs.lottie)
+    implementation(libs.gson)
+
+    testImplementation(libs.junit)
+}
+
+configurations.configureEach {
+    exclude(group: "com.google.android.gms", module: "play-services-ads")
+    exclude(group: "com.google.android.gms", module: "play-services-ads-lite")
+    exclude(group: "com.google.android.gms", module: "play-services-ads-base")
+    exclude(group: "com.google.android.gms", module: "play-services-ads-api")
+}

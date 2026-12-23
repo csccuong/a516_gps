@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">选择语言</string>
+    <string name="please_select_language_to_continue">请选择语言以继续</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="next">下一步</string>
+    <string name="onboarding_finish">开始使用</string>
+    <string name="loading_ads">正在加载广告...</string>
+    <string name="this_action_can_contain_ads">此操作可能包含广告...</string>
+
+    <string name="title_intro_1">实时 <font color="#5250D3">GPS</font> 位置共享</string>
+    <string name="title_intro_2">创建私密位置圈子</string>
+    <string name="title_intro_3">通过邀请码或 QR 加入</string>
+    <string name="title_intro_4">安全且基于同意的追踪</string>
+
+    <string name="title_intro1">通过街道、卫星和混合地图视图，实时追踪您的亲友位置。</string>
+    <string name="title_intro2">在一处轻松管理家人、朋友、学校、办公或旅行等不同群组。</string>
+    <string name="title_intro3">使用邀请码或 QR 二维码，几秒钟内即可邀请成员或加入任意圈子。</string>
+    <string name="title_intro4">位置共享仅在双方同意下生效，全面保护您的个人隐私。</string>
+</resources>

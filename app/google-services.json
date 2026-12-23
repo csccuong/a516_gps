@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "898303519463",
+    "firebase_url": "https://a516-gps-tracker-phone-default-rtdb.firebaseio.com",
+    "project_id": "a516-gps-tracker-phone",
+    "storage_bucket": "a516-gps-tracker-phone.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898303519463:android:7d26e322a232c1bc91d042",
+        "android_client_info": {
+          "package_name": "com.geotrack.phonelocation.gpstracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcGQqYDXl5exHtfpbHW-Kr-l0NJYL123w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

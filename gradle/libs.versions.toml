@@ -1,0 +1,59 @@
+[versions]
+agp = "9.5.3"
+gson = "2.15.0"
+firebase = "35.3.0"
+coroutines = "1.11.0"
+lifecycle = "2.11.1"
+camerax = "1.5.1"
+
+[libraries]
+coreKtx = { group = "androidx.core", name = "core-ktx", version = "1.19.1" }
+activityKtx = { group = "androidx.activity", name = "activity-ktx", version = "1.13.0" }
+lifecycleViewModelKtx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycle" }
+lifecycleRuntimeKtx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycle" }
+coroutinesAndroid = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version = "1.8.0" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+material = { group = "com.google.android.material", name = "material", version = "1.14.0" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version = "2.2.2" }
+playServicesMaps = { group = "com.google.android.gms", name = "play-services-maps", version = "20.1.0" }
+playServicesLocation = { group = "com.google.android.gms", name = "play-services-location", version = "21.4.0" }
+playServicesCodeScanner = { group = "com.google.android.gms", name = "play-services-code-scanner", version = "16.1.0" }
+zxingCore = { group = "com.google.zxing", name = "core", version = "3.5.4" }
+cameraCore = { group = "androidx.camera", name = "camera-core", version.ref = "camerax" }
+cameraCamera2 = { group = "androidx.camera", name = "camera-camera2", version.ref = "camerax" }
+cameraLifecycle = { group = "androidx.camera", name = "camera-lifecycle", version.ref = "camerax" }
+cameraView = { group = "androidx.camera", name = "camera-view", version.ref = "camerax" }
+billing = { group = "com.android.billingclient", name = "billing", version = "9.2.1" }
+
+# Firebase
+firebaseBom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebase" }
+firebaseAnalytics = { group = "com.google.firebase", name = "firebase-analytics" }
+firebaseConfig = { group = "com.google.firebase", name = "firebase-config" }
+firebaseDatabase = { group = "com.google.firebase", name = "firebase-database" }
+firebaseAuth = { group = "com.google.firebase", name = "firebase-auth" }
+firebaseCrashlytics = { group = "com.google.firebase", name = "firebase-crashlytics" }
+
+# UI & Core (used by D516 & library-gma)
+shimmer = { group = "com.facebook.shimmer", name = "shimmer", version = "0.5.0" }
+installReferrer = { group = "com.android.installreferrer", name = "installreferrer", version = "2.2" }
+lottie = { group = "com.airbnb.android", name = "lottie", version = "6.7.1" }
+
+# Ads SDK (GMA Next-Gen) + Mediation
+libraryGma = { group = "com.cscapp", name = "library-gma", version = "0.1.3" }
+facebookCore = { group = "com.facebook.android", name = "facebook-core", version = "19.0.1" }
+facebookMediation = { group = "com.google.ads.mediation", name = "facebook", version = "6.22.1.0" }
+applovinMediation = { group = "com.google.ads.mediation", name = "applovin", version = "13.7.1.0" }
+inmobiMediation = { group = "com.google.ads.mediation", name = "inmobi", version = "11.6.0.0" }
+pangleMediation = { group = "com.google.ads.mediation", name = "pangle", version = "8.5.0.2.0" }
+mintegralMediation = { group = "com.google.ads.mediation", name = "mintegral", version = "17.2.31.0" }
+unityAds = { group = "com.unity3d.ads", name = "unity-ads", version = "4.22.0" }
+unityMediation = { group = "com.google.ads.mediation", name = "unity", version = "4.22.0.0" }
+pubscaleAdapter = { group = "com.pubscale.ads", name = "admob-adapter", version = "1.0.5" }
+junit = { group = "junit", name = "junit", version = "4.13.2" }
+
+[plugins]
+androidApplication = { id = "com.android.application", version.ref = "agp" }
+googleServices = { id = "com.google.gms.google-services", version = "4.6.0" }
+firebaseCrashlytics = { id = "com.google.firebase.crashlytics", version = "3.0.8" }
+firebaseAppDistribution = { id = "com.google.firebase.appdistribution", version = "5.3.1" }

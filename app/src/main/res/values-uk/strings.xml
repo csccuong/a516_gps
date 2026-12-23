@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">Оберіть мову</string>
+    <string name="please_select_language_to_continue">Будь ласка, оберіть мову, щоб продовжити</string>
+    <string name="save">Зберегти</string>
+    <string name="cancel">Скасувати</string>
+    <string name="next">Далі</string>
+    <string name="onboarding_finish">Почати</string>
+    <string name="loading_ads">Завантаження реклами...</string>
+    <string name="this_action_can_contain_ads">Ця дія може містити рекламу...</string>
+
+    <string name="title_intro_1">Поширення <font color="#5250D3">GPS</font>-геолокації наживо</string>
+    <string name="title_intro_2">Створюйте приватні кола геолокації</string>
+    <string name="title_intro_3">Приєднання за кодом або QR</string>
+    <string name="title_intro_4">Безпечне відстеження за згодою</string>
+
+    <string name="title_intro1">Відстежуйте близьких на карті в реальному часі з режимами вулиць, супутника та гібриду.</string>
+    <string name="title_intro2">Організуйте окремі групи для сім\'ї, друзів, школи, офісу чи подорожей в одному місці.</string>
+    <string name="title_intro3">Запрошуйте учасників або приєднуйтесь до будь-якого кола за секунди через код запрошення чи QR.</string>
+    <string name="title_intro4">Обмін геолокацією працює лише за взаємною згодою, повністю захищаючи вашу приватність.</string>
+</resources>

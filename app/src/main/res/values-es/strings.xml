@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">Seleccionar idioma</string>
+    <string name="please_select_language_to_continue">Selecciona un idioma para continuar</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="next">Siguiente</string>
+    <string name="onboarding_finish">Comenzar</string>
+    <string name="loading_ads">Cargando anuncios...</string>
+    <string name="this_action_can_contain_ads">Esta acción puede contener anuncios...</string>
+    <string name="title_intro_1">Ubicación <font color="#5250D3">GPS</font> en tiempo real</string>
+    <string name="title_intro_2">Crea círculos privados de ubicación</string>
+    <string name="title_intro_3">Únete con código o QR</string>
+    <string name="title_intro_4">Seguimiento seguro y con consentimiento</string>
+    <string name="title_intro1">Sigue a tus seres queridos en vivo en el mapa con vistas de calle, satélite e híbrida.</string>
+    <string name="title_intro2">Organiza grupos separados para familia, amigos, escuela, oficina o viajes en un solo lugar.</string>
+    <string name="title_intro3">Invita miembros o únete a cualquier círculo en segundos usando un código de invitación o QR.</string>
+    <string name="title_intro4">Compartir ubicación solo funciona con consentimiento mutuo, protegiendo tu privacidad por completo.</string>
+</resources>

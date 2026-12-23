@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">GPS Tracker: Phone Location</string>
+
+    <!-- FO Onboarding -->
+    <string name="title_intro_1">Real-Time <font color="#5250D3">GPS</font> Location Sharing</string>
+    <string name="title_intro_2">Create Private Location Circles</string>
+    <string name="title_intro_3">Join via Code or QR</string>
+    <string name="title_intro_4">Safe &amp; Consent-Based Tracking</string>
+    <string name="title_intro1">Track your loved ones live on the map with street, satellite, and hybrid views.</string>
+    <string name="title_intro2">Organize separate groups for family, friends, school, office, or travel in one place.</string>
+    <string name="title_intro3">Invite members or join any circle in seconds using an invite code or QR.</string>
+    <string name="title_intro4">Location sharing only works with mutual consent, keeping your privacy completely protected.</string>
+    <string name="next">Next</string>
+    <string name="onboarding_finish">Get Started</string>
+
+    <!-- Language Screen & Common Actions -->
+    <string name="languages">Select language</string>
+    <string name="please_select_language_to_continue">Please select language to continue</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Ads & Loading -->
+    <string name="loading_ads">Loading ads...</string>
+    <string name="this_action_can_contain_ads">This action can contain ads...</string>
+
+    <!-- Supported Language Names (non-translatable native/canonical labels used by EnumSelectLanguage) -->
+    <string name="english" translatable="false">English</string>
+    <string name="spanish" translatable="false">Spanish</string>
+    <string name="portuguese" translatable="false">Portuguese</string>
+    <string name="hindi" translatable="false">Hindi</string>
+    <string name="french" translatable="false">French</string>
+    <string name="russia" translatable="false">Russia</string>
+    <string name="germany" translatable="false">Germany</string>
+    <string name="indonesia" translatable="false">Indonesia</string>
+    <string name="vietnamese" translatable="false">Vietnamese</string>
+    <string name="arabic" translatable="false">Arabic</string>
+    <string name="japan" translatable="false">Japan</string>
+    <string name="korea" translatable="false">Korea</string>
+    <string name="thailand" translatable="false">Thailand</string>
+    <string name="turkey" translatable="false">Turkey</string>
+    <string name="poland" translatable="false">Poland</string>
+    <string name="ukraine" translatable="false">Ukraine</string>
+    <string name="kazakhstan" translatable="false">Kazakhstan</string>
+    <string name="italian" translatable="false">Italian</string>
+    <string name="chinese" translatable="false">Chinese</string>
+</resources>

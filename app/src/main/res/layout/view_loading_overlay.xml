@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLoadingOverlay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#52181D27"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:id="@+id/cardLoadingBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_popup_card"
+        android:elevation="12dp"
+        android:gravity="center"
+        android:minWidth="196dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="28dp"
+        android:paddingVertical="22dp">
+
+        <com.geotrack.phonelocation.gpstracker.ui.common.RadarLoadingView
+            android:id="@+id/radarLoader"
+            android:layout_width="76dp"
+            android:layout_height="76dp" />
+
+        <TextView
+            android:id="@+id/tvLoadingMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/lufga_semi_bold"
+            android:gravity="center"
+            android:maxWidth="220dp"
+            android:text="@string/loading_default"
+            android:textColor="@color/app_text_primary"
+            android:textSize="14sp" />
+    </LinearLayout>
+</FrameLayout>

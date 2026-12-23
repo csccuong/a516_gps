@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">Выберите язык</string>
+    <string name="please_select_language_to_continue">Пожалуйста, выберите язык для продолжения</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="next">Далее</string>
+    <string name="onboarding_finish">Начать</string>
+    <string name="loading_ads">Загрузка рекламы...</string>
+    <string name="this_action_can_contain_ads">Это действие может содержать рекламу...</string>
+    <string name="title_intro_1">Передача <font color="#5250D3">GPS</font> в реальном времени</string>
+    <string name="title_intro_2">Создавайте частные круги</string>
+    <string name="title_intro_3">Вход по коду или QR</string>
+    <string name="title_intro_4">Безопасно &amp; по согласию</string>
+    <string name="title_intro1">Отслеживайте близких в реальном времени на карте со схемами, спутником и гибридным видом.</string>
+    <string name="title_intro2">Объединяйте семью, друзей, школу, коллег или попутчиков в отдельные группы.</string>
+    <string name="title_intro3">Приглашайте участников или присоединяйтесь к любому кругу за секунды по коду или QR.</string>
+    <string name="title_intro4">Передача геолокации работает только по взаимному согласию, полностью защищая вашу приватность.</string>
+</resources>

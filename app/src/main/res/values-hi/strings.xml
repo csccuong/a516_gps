@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">भाषा चुनें</string>
+    <string name="please_select_language_to_continue">जारी रखने के लिए कृपया भाषा चुनें</string>
+    <string name="save">सहेजें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="next">आगे</string>
+    <string name="onboarding_finish">शुरू करें</string>
+    <string name="loading_ads">विज्ञापन लोड हो रहे हैं...</string>
+    <string name="this_action_can_contain_ads">इस क्रिया में विज्ञापन शामिल हो सकते हैं...</string>
+    <string name="title_intro_1">रीयल-टाइम <font color="#5250D3">GPS</font> लोकेशन शेयरिंग</string>
+    <string name="title_intro_2">निजी लोकेशन सर्कल बनाएं</string>
+    <string name="title_intro_3">कोड या QR से जुड़ें</string>
+    <string name="title_intro_4">सुरक्षित &amp; सहमति-आधारित ट्रैकिंग</string>
+    <string name="title_intro1">स्ट्रीट, सैटेलाइट और हाइब्रिड व्यू के साथ मैप पर अपने प्रियजनों को लाइव ट्रैक करें।</string>
+    <string name="title_intro2">परिवार, दोस्तों, स्कूल, ऑफिस या यात्रा के लिए अलग-अलग ग्रुप एक ही जगह व्यवस्थित करें।</string>
+    <string name="title_intro3">आमंत्रण कोड या QR का उपयोग करके कुछ ही सेकंड में सदस्यों को आमंत्रित करें या किसी सर्कल में शामिल हों।</string>
+    <string name="title_intro4">लोकेशन शेयरिंग केवल आपसी सहमति से काम करती है, जिससे आपकी गोपनीयता पूरी तरह सुरक्षित रहती है।</string>
+</resources>

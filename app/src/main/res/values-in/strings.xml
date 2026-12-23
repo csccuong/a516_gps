@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">Pilih bahasa</string>
+    <string name="please_select_language_to_continue">Silakan pilih bahasa untuk melanjutkan</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="next">Berikutnya</string>
+    <string name="onboarding_finish">Mulai</string>
+    <string name="loading_ads">Memuat iklan...</string>
+    <string name="this_action_can_contain_ads">Tindakan ini dapat berisi iklan...</string>
+    <string name="title_intro_1">Berbagi Lokasi <font color="#5250D3">GPS</font> Real-Time</string>
+    <string name="title_intro_2">Buat Lingkaran Lokasi Pribadi</string>
+    <string name="title_intro_3">Gabung lewat Kode atau QR</string>
+    <string name="title_intro_4">Pelacakan Aman &amp; Atas Persetujuan</string>
+    <string name="title_intro1">Lacak orang tercinta secara langsung di peta dengan tampilan jalan, satelit, dan hibrida.</string>
+    <string name="title_intro2">Atur grup terpisah untuk keluarga, teman, sekolah, kantor, atau perjalanan di satu tempat.</string>
+    <string name="title_intro3">Undang anggota atau gabung ke lingkaran mana pun dalam hitungan detik dengan kode undangan atau QR.</string>
+    <string name="title_intro4">Berbagi lokasi hanya berfungsi atas persetujuan bersama, menjaga privasi Anda terlindungi sepenuhnya.</string>
+</resources>

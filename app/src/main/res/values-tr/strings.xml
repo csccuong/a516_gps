@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages">Dil seçin</string>
+    <string name="please_select_language_to_continue">Devam etmek için lütfen bir dil seçin</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="next">İleri</string>
+    <string name="onboarding_finish">Başlayın</string>
+    <string name="loading_ads">Reklamlar yükleniyor...</string>
+    <string name="this_action_can_contain_ads">Bu işlem reklam içerebilir...</string>
+    <string name="title_intro_1">Gerçek Zamanlı <font color="#5250D3">GPS</font> Konum Paylaşımı</string>
+    <string name="title_intro_2">Özel Konum Çevreleri Oluşturun</string>
+    <string name="title_intro_3">Kod veya QR ile Katılın</string>
+    <string name="title_intro_4">Güvenli &amp; Onaylı Takip</string>
+    <string name="title_intro1">Sevdiklerinizi sokak, uydu ve hibrit görünümlerle haritada canlı olarak takip edin.</string>
+    <string name="title_intro2">Aile, arkadaşlar, okul, iş veya seyahat için ayrı grupları tek bir yerde düzenleyin.</string>
+    <string name="title_intro3">Davet kodu veya QR kullanarak saniyeler içinde üye davet edin ya da herhangi bir çevreye katılın.</string>
+    <string name="title_intro4">Konum paylaşımı yalnızca karşılıklı onay ile çalışır ve gizliliğinizi tamamen korur.</string>
+</resources>
